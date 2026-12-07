@@ -28,7 +28,7 @@ window.GA_CONTENT = {
   assurance: "[COMPAGNIE ET N° DE POLICE]",
 
   // Contact et recrutement
-  horaires_bureaux: "[HORAIRES]",
+  horaires_bureaux: "8h à 17h",
   critere_experience: "[À CONFIRMER]"
 };
 
