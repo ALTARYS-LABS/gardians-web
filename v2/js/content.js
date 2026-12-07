@@ -21,7 +21,7 @@ window.GA_CONTENT = {
   zones_intervention: "[COMMUNES ET VILLES COUVERTES]",
 
   // À propos (agrément et RCCM : voir plus haut, partagés avec le pied de page)
-  fondateur: "[NOM DU FONDATEUR]",
+  fondateur: "Frédéric CANDAS",
   histoire: "[COMPLÉTER : parcours du fondateur, premiers clients, évolution de l'entreprise, villes couvertes.]",
   recrutement_controles: "[À CONFIRMER]",
   formation: "[DURÉE ET CONTENU À CONFIRMER]",
