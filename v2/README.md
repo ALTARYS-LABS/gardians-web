@@ -33,6 +33,7 @@ v2/
   js/config.js           Configuration des formulaires (Formspree, limites des CV)
   js/forms.js            Validation et envoi des formulaires
   js/nav.js              Menu repliable
+  js/map.js              Carte Google Maps chargée après clic (recherche réglée dans js/config.js)
   fonts/                 Barlow et Barlow Condensed (woff2, hébergées localement)
   images/                Visuels de la maquette, optimisés (2 tailles par photo)
 ```
