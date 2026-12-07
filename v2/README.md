@@ -20,6 +20,7 @@ v2/
   services.html          Services (ancres #gardiennage #protection #rondes #acces #evenementiel #chantiers)
   implantations.html     Nos implantations
   a-propos.html          À propos
+  temoignages.html       Témoignages clients (13)
   contact.html           Contact et recrutement (ancres #devis #coordonnees #recrutement)
   mentions-legales.html  Page provisoire (non maquettée)
   confidentialite.html   Page provisoire (non maquettée)
@@ -36,7 +37,7 @@ v2/
   images/                Visuels de la maquette, optimisés (2 tailles par photo)
 ```
 
-L'en-tête et le pied de page sont recopiés dans chaque page HTML. Une modification se reporte dans les 8 fichiers. Seul l'attribut `aria-current="page"` du menu change d'une page à l'autre.
+L'en-tête et le pied de page sont recopiés dans chaque page HTML. Une modification se reporte dans les 9 fichiers. Seul l'attribut `aria-current="page"` du menu change d'une page à l'autre.
 
 ## Textes à renseigner
 

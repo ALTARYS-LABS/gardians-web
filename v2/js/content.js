@@ -16,14 +16,6 @@ window.GA_CONTENT = {
   horaires_permanence: "[HORAIRES À CONFIRMER]",
   agrement_accueil: "[AGRÉMENT À RENSEIGNER]",
 
-  // Accueil - témoignages (texte, puis "Nom, fonction, entreprise")
-  temoignage_1_texte: "[TÉMOIGNAGE CLIENT À INSÉRER : une ou deux phrases sur la qualité du service et la réactivité des équipes.]",
-  temoignage_1_auteur: "[Nom, fonction, entreprise]",
-  temoignage_2_texte: "[TÉMOIGNAGE CLIENT À INSÉRER : une ou deux phrases sur la qualité du service et la réactivité des équipes.]",
-  temoignage_2_auteur: "[Nom, fonction, entreprise]",
-  temoignage_3_texte: "[TÉMOIGNAGE CLIENT À INSÉRER : une ou deux phrases sur la qualité du service et la réactivité des équipes.]",
-  temoignage_3_auteur: "[Nom, fonction, entreprise]",
-
   // Services - rondes et intervention
   rapport_ronde: "[À CONFIRMER]",
   zones_intervention: "[COMMUNES ET VILLES COUVERTES]",

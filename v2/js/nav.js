@@ -30,7 +30,7 @@
   });
 
   // Retour en desktop : état réinitialisé
-  window.matchMedia('(min-width: 1180px)').addEventListener('change', function (mq) {
+  window.matchMedia('(min-width: 1300px)').addEventListener('change', function (mq) {
     if (mq.matches) setOpen(false);
   });
 })();

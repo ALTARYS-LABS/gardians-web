@@ -83,19 +83,7 @@
 .reason__text { display: flex; flex-direction: column; gap: 6px; }
 .why__body .btn { align-self: flex-start; }
 
-/* Témoignages */
-.temoignages__inner { display: flex; flex-direction: column; gap: 40px; }
-.temoignage-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
-  gap: 24px;
-}
-.temoignage {
-  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
-  padding: 32px; display: flex; flex-direction: column; gap: 20px;
-}
-.temoignage blockquote { font-size: 18px; line-height: 1.6; color: var(--text); }
-.temoignage figcaption { font-size: 15px; line-height: 1.5; color: var(--text-muted); font-weight: 600; }
+/* Témoignages : styles partagés dans site.css */
 
 /* Bandeau recrutement */
 .recrut__inner {
@@ -121,6 +109,5 @@
   .hero__ctas .btn { flex: 1 1 100%; }
   .why { gap: 40px; }
   .why__img { height: auto; aspect-ratio: 4 / 3; }
-  .temoignage { padding: 24px; }
   .recrut .btn, .cta__actions .btn { width: 100%; }
 }

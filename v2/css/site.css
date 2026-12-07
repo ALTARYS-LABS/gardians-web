@@ -185,8 +185,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
   border-left: 3px solid var(--yellow); padding-left: 14px;
 }
 
-.nav { display: flex; align-items: center; gap: 4px 28px; }
-.nav__list { display: flex; align-items: center; gap: 4px 28px; }
+.nav { display: flex; align-items: center; gap: 4px 24px; }
+.nav__list { display: flex; align-items: center; gap: 4px 24px; }
+.nav__link, .nav__cta { white-space: nowrap; }
 .nav__link {
   display: block; font-size: 17px; font-weight: 600; color: var(--black);
   padding: 10px 0; border-bottom: 4px solid transparent;
@@ -213,7 +214,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .nav-toggle[aria-expanded="true"] .nav-toggle__bars::before { transform: translateY(6px) rotate(45deg); }
 .nav-toggle[aria-expanded="true"] .nav-toggle__bars::after { transform: translateY(-6px) rotate(-45deg); }
 
-@media (max-width: 1179px) {
+@media (max-width: 1299px) {
   .nav-toggle { display: inline-flex; }
   .nav {
     display: none;
@@ -338,4 +339,23 @@ select.field__input { appearance: auto; }
   .page-hero__lead { font-size: 17px; }
   .band__inner { padding-top: 56px; padding-bottom: 56px; }
   .band__inner .btn, .form .btn { width: 100%; align-self: stretch; }
+}
+
+/* Témoignages (Accueil et page Témoignages) */
+.temoignages__inner { display: flex; flex-direction: column; gap: 40px; }
+.temoignages__head { display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; align-items: flex-end; }
+.temoignages__head .link { align-self: auto; }
+.temoignage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: 24px;
+}
+.temoignage {
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 32px; display: flex; flex-direction: column; gap: 20px;
+}
+.temoignage blockquote { font-size: 18px; line-height: 1.6; color: var(--text); flex: 1; }
+.temoignage figcaption { font-size: 15px; line-height: 1.5; color: var(--black); font-weight: 700; border-left: 4px solid var(--yellow); padding-left: 12px; }
+@media (max-width: 767px) {
+  .temoignage { padding: 24px; }
 }
