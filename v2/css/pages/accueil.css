@@ -17,6 +17,7 @@
   font-size: 14px; font-weight: 600; line-height: 1.4; letter-spacing: .03em;
 }
 .iso-pill svg { flex: none; }
+.hero__media { display: flex; flex-direction: column; gap: 16px; }
 .hero__media img { width: 100%; height: auto; border-bottom: 6px solid var(--yellow); }
 
 /* S'adapter à vos besoins */
