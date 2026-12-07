@@ -370,6 +370,13 @@ select.field__input { appearance: auto; }
   letter-spacing: .08em; text-transform: uppercase; color: var(--black);
 }
 
+/* Alignement des filets d'une carte à l'autre sur une même rangée (badge / texte / organisation) */
+@media (min-width: 768px) {
+  @supports (grid-template-rows: subgrid) {
+    .temoignage { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 16px; }
+  }
+}
+
 @media (max-width: 767px) {
   .temoignage-grid { gap: 16px; }
   .temoignage { padding: 20px; gap: 14px; }
