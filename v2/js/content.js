@@ -8,7 +8,7 @@
  */
 window.GA_CONTENT = {
   // Pied de page (toutes les pages)
-  annee: "[ANNÉE]",
+  annee: "2026",
   rccm: "[N° RCCM]",
   agrement: "[N° D'AGRÉMENT]",
 
@@ -29,8 +29,6 @@ window.GA_CONTENT = {
   zones_intervention: "[COMMUNES ET VILLES COUVERTES]",
 
   // À propos (agrément et RCCM : voir plus haut, partagés avec le pied de page)
-  // Points à trancher : Gardian's fondée en 1998, SARL GARDIAN'S ASSISTANCE créée en 2003
-  annee_creation: "[ANNÉE DE CRÉATION]",
   fondateur: "[NOM DU FONDATEUR]",
   histoire: "[COMPLÉTER : parcours du fondateur, premiers clients, évolution de l'entreprise, villes couvertes.]",
   recrutement_controles: "[À CONFIRMER]",
