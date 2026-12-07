@@ -13,7 +13,7 @@ window.GA_CONTENT = {
   agrement: "[N° D'AGRÉMENT]",
 
   // Accueil - engagements
-  horaires_permanence: "[HORAIRES À CONFIRMER]",
+  horaires_permanence: "24h/24, 7j/7",
   agrement_accueil: "[AGRÉMENT À RENSEIGNER]",
 
   // Services - rondes et intervention
