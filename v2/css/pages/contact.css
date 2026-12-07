@@ -1,0 +1,24 @@
+/* Contact et recrutement */
+.devis { align-items: start; padding-top: 80px; padding-bottom: 80px; }
+.devis .form, .coords { scroll-margin-top: 24px; }
+.aside { display: flex; flex-direction: column; gap: 24px; }
+.coords {
+  background: var(--grey-bg); border-top: 4px solid var(--black); border-radius: var(--radius);
+  padding: 32px; display: flex; flex-direction: column; gap: 18px;
+}
+.coords h2 { font-size: 24px; font-weight: 700; color: var(--black); }
+.coords__item { display: flex; flex-direction: column; gap: 4px; font-size: 17px; line-height: 1.5; }
+.coords__label { font-weight: 600; color: var(--black); }
+.coords__item a { width: fit-content; text-decoration: underline; text-decoration-color: var(--grey-500); text-underline-offset: 3px; }
+.coords__item a:hover { text-decoration-color: var(--black); }
+.coords address { font-style: normal; display: flex; flex-direction: column; }
+.map-slot { min-height: 240px; padding: 24px; font-size: 16px; line-height: 1.5; }
+.recrutement { align-items: start; padding-top: 80px; padding-bottom: 80px; }
+#recrutement { scroll-margin-top: 0; }
+.recrutement__text { display: flex; flex-direction: column; gap: 20px; }
+.recrutement__text .checks { gap: 10px; }
+.form--card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; }
+@media (max-width: 767px) {
+  .devis, .recrutement { padding-top: 56px; padding-bottom: 56px; }
+  .coords, .form--card { padding: 24px; }
+}
