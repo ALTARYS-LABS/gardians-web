@@ -15,9 +15,9 @@ window.GA_CONFIG = {
     maxSizeMb: 5,
     extensions: [".pdf", ".doc", ".docx"]
   },
-  // Carte Google Maps (page Contact) : recherche de la fiche Google de l'entreprise.
-  // Les coordonnées GPS du visuel "Localisation du siège" (5°18'21" N, 4°11'01" O)
-  // tombent dans la lagune, hors de Treichville : ne pas les utiliser.
+  // Carte Google Maps (page Contact) : recherche de la fiche Google de l'entreprise
+  // (5.3057, -4.0170225, soit 5°18'21" N, 4°01'01" O, coordonnées reportées
+  // sur le visuel "Localisation du siège" qui portait par erreur 4°11'1" W).
   map: {
     query: "GARDIAN'S ASSISTANCE Treichville Abidjan",
     zoom: 16
