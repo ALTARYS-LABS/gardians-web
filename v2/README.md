@@ -35,6 +35,7 @@ v2/
   js/nav.js              Menu repliable
   js/map.js              Carte Google Maps chargée après clic (recherche réglée dans js/config.js)
   js/implantations.js    Carte des implantations : surbrillance de la ville cliquée
+  outils/version-assets.py  Ajoute ?v=<empreinte> aux liens CSS et JS (à lancer avant chaque commit qui modifie un CSS ou un JS)
   fonts/                 Barlow et Barlow Condensed (woff2, hébergées localement)
   images/                Visuels de la maquette, optimisés (2 tailles par photo)
 ```
@@ -64,3 +65,12 @@ Projet Cloudflare Pages dédié (adresse prévue : gardians2.altaryslabs.com), r
 ## Indexation
 
 Pendant la phase de comparaison, toutes les pages portent `noindex, nofollow` (balise meta et en-tête `_headers`). À retirer à la mise en production.
+
+## Cache des navigateurs
+
+Cloudflare demande aux navigateurs de garder les fichiers CSS et JS 4 heures en cache. Pour qu'une modification soit visible tout de suite, chaque lien porte un numéro de version calculé à partir du contenu du fichier (`site.css?v=514b8534`). Après toute modification d'un CSS ou d'un JS, lancer :
+
+```
+python3 v2/outils/version-assets.py
+```
+

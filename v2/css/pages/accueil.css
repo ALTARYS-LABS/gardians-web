@@ -112,3 +112,5 @@
   .why__img { height: auto; aspect-ratio: 4 / 3; }
   .recrut .btn, .cta__actions .btn { width: 100%; }
 }
+/* Carte Google Maps : mêmes proportions que l'image "Localisation du siège" */
+.hero__media .map-frame { height: auto; aspect-ratio: 1400 / 945; }
