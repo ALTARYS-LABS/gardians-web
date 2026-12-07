@@ -12,7 +12,7 @@
 .coords__item a { width: fit-content; text-decoration: underline; text-decoration-color: var(--grey-500); text-underline-offset: 3px; }
 .coords__item a:hover { text-decoration-color: var(--black); }
 .coords address { font-style: normal; display: flex; flex-direction: column; }
-.map-slot { min-height: 240px; padding: 24px; font-size: 16px; line-height: 1.5; }
+.map-img { width: 100%; height: auto; border-bottom: 6px solid var(--yellow); }
 .recrutement { align-items: start; padding-top: 80px; padding-bottom: 80px; }
 #recrutement { scroll-margin-top: 0; }
 .recrutement__text { display: flex; flex-direction: column; gap: 20px; }

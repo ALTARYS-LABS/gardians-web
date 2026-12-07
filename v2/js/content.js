@@ -39,7 +39,6 @@ window.GA_CONTENT = {
 
   // Contact et recrutement
   horaires_bureaux: "[HORAIRES]",
-  carte_bureaux: "[CARTE : emplacement des bureaux à Abidjan]",
   critere_experience: "[À CONFIRMER]"
 };
 
