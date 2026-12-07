@@ -14,7 +14,7 @@
 .ville[aria-pressed="true"] { background: var(--black); color: var(--white); }
 .impl__map {
   border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; background: var(--white);
-  display: flex; justify-content: center;
+  display: flex; flex-direction: column; align-items: center; gap: 20px;
 }
 .carte { display: block; width: 100%; max-width: 520px; height: auto; overflow: visible; }
 .carte__pays { fill: var(--grey-bg); stroke: var(--black); stroke-width: 2.5; stroke-linejoin: round; }
@@ -34,7 +34,20 @@
 .carte__ville:hover text, .carte__ville.is-active text { display: block; }
 .carte__siege rect { fill: var(--black); stroke: var(--white); stroke-width: 2; }
 .carte__siege text { font-size: 26px; }
-.carte.has-active .carte__siege text { display: none; } /* évite le chevauchement avec le nom de la ville choisie */
+.carte.has-active:not(.carte--encart) .carte__siege text { display: none; } /* évite le chevauchement avec le nom de la ville choisie */
+
+.impl__map .map-consent { width: 100%; max-width: 520px; }
+.carte__zone { fill: none; stroke: var(--black); stroke-width: 2; stroke-dasharray: 6 5; }
+
+/* Encart : région d'Abidjan, noms toujours affichés */
+.encart { width: 100%; max-width: 520px; border-top: 1px solid var(--line); padding-top: 16px; }
+.encart__titre {
+  font-family: var(--font-title); font-weight: 700; font-size: 15px; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--black); margin-bottom: 8px;
+}
+.carte--encart { border: 2px dashed var(--black); background: #E4EEF5; overflow: hidden; }
+.carte--encart .carte__ville text { display: block; font-size: 22px; }
+.carte--encart .carte__siege text { font-size: 22px; }
 
 /* Deux colonnes sur grand écran, carte visible pendant le défilement de la liste ; carte au-dessus de la liste sinon */
 @media (min-width: 1024px) {
