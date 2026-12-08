@@ -9,12 +9,12 @@
 window.GA_CONTENT = {
   // Pied de page (toutes les pages)
   annee: "2026",
-  rccm: "[N° RCCM]",
-  agrement: "[N° D'AGRÉMENT]",
+  rccm: "CI-ABJ-2013-M-128888",
+  agrement: "134/MEMIS/CAB du 02/04/2014",
 
   // Accueil - engagements
   horaires_permanence: "24h/24, 7j/7",
-  agrement_accueil: "[AGRÉMENT À RENSEIGNER]",
+  agrement_accueil: "(agrément n° 134/MEMIS/CAB du 02/04/2014)",
 
   // Services - rondes et intervention
   rapport_ronde: "[À CONFIRMER]",
