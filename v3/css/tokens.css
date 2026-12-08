@@ -1,0 +1,43 @@
+/* GARDIAN'S ASSISTANCE v3 - design tokens (maquette Claude Design, 2026-12) */
+
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 400; font-display: swap; src: url('../fonts/barlow-400.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 500; font-display: swap; src: url('../fonts/barlow-500.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 600; font-display: swap; src: url('../fonts/barlow-600.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/barlow-700.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 600; font-display: swap; src: url('../fonts/barlow-condensed-600.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/barlow-condensed-700.woff2') format('woff2'); }
+
+:root {
+  /* Couleurs */
+  --black: #0B0B0C;
+  --yellow: #F2E440;
+  --white: #FFFFFF;
+  --grey-bg: #F4F4F5;
+  --hero-bg: #F3F5F9;
+  --line: #DEDEE1;
+  --line-dark: #2E2E33;
+  --text: #18181B;
+  --text-body: #2F2F33;
+  --text-muted: #52525B;
+  --text-on-dark: #E4E4E7;
+  --grey-500: #71717A;
+  --stripe-a: #E4E4E7;
+  --stripe-b: #EEEEF0;
+
+  /* Typographies */
+  --font-body: 'Barlow', Arial, sans-serif;
+  --font-title: 'Barlow Condensed', Arial, sans-serif;
+
+  /* Mise en page */
+  --container: 1200px;
+  --gutter: 24px;
+  --radius: 3px;
+  --section-y: 88px;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --gutter: 20px;
+    --section-y: 64px;
+  }
+}
