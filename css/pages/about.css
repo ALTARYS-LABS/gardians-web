@@ -79,7 +79,7 @@
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 0.85rem;
-  color: var(--color-yellow);
+  color: var(--color-black);
   margin-bottom: 4px;
 }
 
@@ -103,18 +103,21 @@
   color: var(--color-text-body);
 }
 
+/* Colonnes CSS : la liste alphabétique s'équilibre en 3, 2 ou 1 colonne */
 .cities-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0 24px;
+  columns: 3;
+  column-gap: 24px;
   margin-top: 40px;
   text-align: left;
 }
+
+.cities-col { display: contents; }
 
 .city-item {
   border-left: 3px solid var(--color-yellow);
   padding: 10px 16px;
   margin-bottom: 6px;
+  break-inside: avoid;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -189,7 +192,7 @@
     gap: 40px;
   }
 
-  .cities-grid { grid-template-columns: 1fr; }
+  .cities-grid { columns: 1; }
 
   .legal-table__label { width: 140px; }
 }
@@ -200,5 +203,17 @@
     gap: 40px;
   }
 
-  .cities-grid { grid-template-columns: repeat(2, 1fr); }
+  .cities-grid { columns: 2; }
 }
+
+/* Sur fond clair, le jaune seul est illisible : texte noir et filet jaune */
+.section-history .section-label,
+.section-presence .section-label,
+.section-legal .section-label {
+  color: var(--color-black);
+  border-left: 3px solid var(--color-yellow);
+  padding-left: 10px;
+  width: fit-content;
+}
+
+.section-presence .section-label.text-center { margin-left: auto; margin-right: auto; }

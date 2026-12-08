@@ -75,7 +75,7 @@
   align-items: center;
   justify-content: space-between;
   height: 72px;
-  gap: 24px;
+  gap: 16px;
 }
 
 .nav__brand {
@@ -92,7 +92,7 @@
 .nav__menu {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 0;
   flex: 1;
   justify-content: center;
 }
@@ -102,7 +102,7 @@
   font-size: 0.85rem;
   font-weight: 500;
   color: var(--color-white);
-  padding: 6px 10px;
+  padding: 6px 6px;
   border-bottom: 2px solid transparent;
   transition: color var(--transition), border-color var(--transition);
   white-space: nowrap;
@@ -156,8 +156,8 @@
   transform: translateY(-7px) rotate(-45deg);
 }
 
-/* Mobile nav */
-@media (max-width: 767px) {
+/* Mobile et tablette : menu hamburger (10 liens) */
+@media (max-width: 1023px) {
   .nav__toggle { display: flex; }
 
   .nav__menu {
@@ -196,9 +196,11 @@
   .nav__cta { display: none; }
 }
 
-@media (min-width: 768px) and (max-width: 1100px) {
-  .nav__menu li a { font-size: 0.78rem; padding: 6px 7px; }
-  .nav__cta { font-size: 0.78rem; padding: 9px 14px; }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .nav__container { gap: 12px; }
+  .nav__menu { gap: 0; }
+  .nav__menu li a { font-size: 0.72rem; padding: 6px 4px; }
+  .nav__cta { font-size: 0.75rem; padding: 9px 12px; }
 }
 
 /* ============================================================
@@ -299,6 +301,9 @@
 .footer__contact ul li a {
   color: rgba(255, 255, 255, 0.7);
   transition: color var(--transition);
+  display: inline-block;
+  min-height: 24px;
+  padding: 3px 0;
 }
 
 .footer__contact ul li a:hover { color: var(--color-yellow); }
@@ -310,7 +315,7 @@
 }
 
 .footer__bottom p {
-  color: rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.6);
   font-size: 0.8rem;
 }
 
