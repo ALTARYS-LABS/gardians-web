@@ -85,3 +85,6 @@ backend/bin
 # MkDocs
 site/
 .venv-docs/
+
+# Maquettes et documents de travail (ne jamais commiter)
+maquette-v2/
