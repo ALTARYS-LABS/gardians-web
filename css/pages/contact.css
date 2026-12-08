@@ -142,3 +142,98 @@ a.contact-info-item__value:hover {
     gap: 48px;
   }
 }
+
+/* ============================================================
+   RECRUTEMENT
+   ============================================================ */
+.section-recrutement {
+  background: var(--color-gray-light);
+  padding: var(--spacing-section) 0;
+  scroll-margin-top: 72px;
+}
+
+.recrutement {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.section-recrutement .section-label {
+  color: var(--color-black);
+  border-left: 3px solid var(--color-yellow);
+  padding-left: 10px;
+  width: fit-content;
+}
+
+.recrutement__text h2 { color: var(--color-text-body); }
+
+.recrutement__intro {
+  margin-top: 20px;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--color-text-body);
+}
+
+.recrutement__criteres {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.recrutement__criteres li {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  font-weight: 500;
+  color: var(--color-black);
+}
+
+.recrutement__check {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  background: var(--color-yellow);
+  color: var(--color-black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.recrutement__check svg { width: 16px; height: 16px; }
+
+.candidature-form {
+  background: var(--color-white);
+  border: 1px solid var(--color-gray-mid);
+  border-top: 3px solid var(--color-yellow);
+  border-radius: var(--radius);
+  padding: 32px;
+}
+
+.candidature-form h3 {
+  font-size: 1.2rem;
+  color: var(--color-black);
+  margin-bottom: 6px;
+}
+
+.candidature-form__note {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: 20px;
+}
+
+.form-hint {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.candidature-form input[type="file"] { padding: 8px 10px; }
+
+@media (max-width: 1023px) {
+  .recrutement { grid-template-columns: 1fr; gap: 40px; }
+}
+
+@media (max-width: 599px) {
+  .candidature-form { padding: 24px 20px; }
+}
