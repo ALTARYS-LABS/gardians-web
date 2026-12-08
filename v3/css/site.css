@@ -19,7 +19,7 @@ a { color: inherit; text-decoration: none; }
 button, input, select, textarea { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
 /* Sur fond clair, l'anneau jaune seul est peu visible : double anneau noir + jaune */
-.on-light :focus-visible, .section--light :focus-visible, .section--grey :focus-visible, .section--hero :focus-visible, .site-header__bar :focus-visible {
+.on-light :focus-visible, .section--light :focus-visible, .section--grey :focus-visible, .section--hero :focus-visible, .site-footer__grid :focus-visible, .site-header__bar :focus-visible {
   outline: 3px solid var(--black);
   box-shadow: 0 0 0 6px var(--yellow);
 }
@@ -245,7 +245,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 /* =========================================================
    PIED DE PAGE
    ========================================================= */
-.site-footer { background: var(--black); color: var(--text-on-dark); }
+/* Bloc des menus sur fond gris clair (comme le hero de l'accueil) ; bande du bas noire */
+.site-footer { background: var(--hero-bg); color: var(--text-body); }
 .site-footer a:hover { text-decoration: underline; }
 .site-footer__grid {
   display: grid;
@@ -257,20 +258,20 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .site-footer__intro { gap: 16px; }
 .site-footer__intro p { font-size: 16px; line-height: 1.6; }
 .site-footer .brand img { width: 88px; height: 88px; }
-.site-footer .brand__word { color: var(--white); }
+.site-footer .brand__word { color: var(--black); }
 .site-footer__socials { display: flex; gap: 8px; }
 .site-footer__social {
   display: flex; align-items: center; justify-content: center;
   width: 36px; height: 36px; border-radius: var(--radius);
-  background: var(--line-dark); color: var(--white);
+  background: var(--black); color: var(--white);
   transition: background-color .2s ease, color .2s ease;
 }
 .site-footer__social:hover { background: var(--yellow); color: var(--black); text-decoration: none; }
 .site-footer__title {
-  font-weight: 700; color: var(--white); letter-spacing: .08em; text-transform: uppercase; font-size: 14px;
+  font-weight: 700; color: var(--black); letter-spacing: .08em; text-transform: uppercase; font-size: 14px;
 }
 .site-footer__stack { display: flex; flex-direction: column; }
-.site-footer__bottom { border-top: 1px solid var(--line-dark); }
+.site-footer__bottom { background: var(--black); color: var(--text-on-dark); }
 .site-footer__bottom-inner {
   display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between;
   padding-top: 20px; padding-bottom: 20px; font-size: 14px; line-height: 1.5;
