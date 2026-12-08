@@ -1,10 +1,5 @@
 /* Nos implantations : liste des villes cliquables, carte SVG, encart Abidjan et carte Google Maps */
 
-.section-implantations {
-  background: var(--color-white);
-  padding: var(--spacing-section) 0;
-}
-
 .impl {
   display: grid;
   gap: 48px;
