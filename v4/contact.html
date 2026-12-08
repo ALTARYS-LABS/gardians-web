@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact et recrutement - GARDIAN'S ASSISTANCE | Devis sous 72h, candidatures</title>
+  <meta name="description" content="Demandez un devis de sécurité, réponse sous 72h. Treichville, Abidjan : 27 21 756 205, 27 24 340 340, contact@gardians.ci. Recrutement d'agents, chefs de poste et superviseurs.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0B0B0C">
+  <link rel="icon" href="./images/logo-gardians.jpg">
+  <link rel="preload" href="./fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./css/tokens.css?v=995774f6">
+  <link rel="stylesheet" href="./css/site.css?v=fd070a3d">
+  <link rel="stylesheet" href="./css/pages/contact.css?v=da43cbf9">
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+
+<!-- EN-TÊTE (identique sur toutes les pages, seul aria-current change) -->
+<header class="site-header">
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span>Sécurité de personnes et de sites en Côte d'Ivoire</span>
+      <span class="topbar__phones">Appelez-nous : <a href="tel:+2252721756205">27 21 756 205</a> / <a href="tel:+2252724340340">27 24 340 340</a></span>
+    </div>
+  </div>
+  <div class="site-header__bar">
+    <div class="container site-header__inner">
+      <a class="brand" href="./index.html" aria-label="GARDIAN'S ASSISTANCE, accueil">
+        <img src="./images/logo-gardians.jpg" alt="GARDIAN'S" width="68" height="68">
+        <span class="brand__word" aria-hidden="true">ASSISTANCE</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="./index.html">Accueil</a></li>
+          <li><a class="nav__link" href="./services.html">Services</a></li>
+          <li><a class="nav__link" href="./implantations.html">Nos implantations</a></li>
+          <li><a class="nav__link" href="./a-propos.html">À propos</a></li>
+          <li><a class="nav__link" href="./temoignages.html">Témoignages</a></li>
+          <li><a class="nav__link" href="./contact.html" aria-current="page">Contact et recrutement</a></li>
+        </ul>
+        <a class="btn btn--yellow nav__cta" href="./contact.html">Demander un devis</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <section class="section--dark">
+    <div class="container page-hero__inner">
+      <span class="eyebrow eyebrow--dark">Contact</span>
+      <h1 class="page-hero__title">Parlons de la sécurité de votre site</h1>
+      <p class="page-hero__lead">Remplissez le formulaire ou appelez-nous. Nous vous répondons sous 72h.</p>
+    </div>
+  </section>
+
+  <!-- DEVIS -->
+  <section class="section--light">
+    <div class="container split devis">
+      <form class="form" id="devis" data-form="devis" novalidate aria-labelledby="devis-titre">
+        <h2 class="h2 h2--sm" id="devis-titre">Demander un devis</h2>
+        <p class="form__note">Les champs marqués <span aria-hidden="true">*</span><span class="visually-hidden">d'un astérisque</span> sont obligatoires.</p>
+        <input type="hidden" name="_subject" value="Demande de devis - site GARDIAN'S ASSISTANCE">
+        <div class="form__hp" aria-hidden="true"><label>Ne pas remplir <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+        <div class="form__grid">
+          <div class="field">
+            <label class="field__label" for="d-nom">Nom et prénom <span class="field__req" aria-hidden="true">*</span></label>
+            <input class="field__input" id="d-nom" name="nom" type="text" autocomplete="name" required aria-describedby="d-nom-err">
+            <span class="field__error" id="d-nom-err"></span>
+          </div>
+          <div class="field">
+            <label class="field__label" for="d-org">Entreprise ou organisation</label>
+            <input class="field__input" id="d-org" name="entreprise" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label class="field__label" for="d-tel">Téléphone <span class="field__req" aria-hidden="true">*</span></label>
+            <input class="field__input" id="d-tel" name="telephone" type="tel" autocomplete="tel" required data-validate="phone" aria-describedby="d-tel-err">
+            <span class="field__error" id="d-tel-err"></span>
+          </div>
+          <div class="field">
+            <label class="field__label" for="d-email">E-mail <span class="field__req" aria-hidden="true">*</span></label>
+            <input class="field__input" id="d-email" name="email" type="email" autocomplete="email" required aria-describedby="d-email-err">
+            <span class="field__error" id="d-email-err"></span>
+          </div>
+        </div>
+        <div class="field">
+          <label class="field__label" for="d-service">Service souhaité</label>
+          <select class="field__input" id="d-service" name="service">
+            <option>Gardiennage de sites</option>
+            <option>Protection de personnes</option>
+            <option>Rondes et intervention</option>
+            <option>Contrôle d'accès et accueil</option>
+            <option>Sécurité événementielle</option>
+            <option>Surveillance de chantiers</option>
+            <option>Je ne sais pas encore</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="field__label" for="d-ville">Ville et commune du site <span class="field__req" aria-hidden="true">*</span></label>
+          <input class="field__input" id="d-ville" name="ville" type="text" autocomplete="address-level2" required aria-describedby="d-ville-err">
+          <span class="field__error" id="d-ville-err"></span>
+        </div>
+        <div class="field">
+          <label class="field__label" for="d-besoin">Décrivez votre besoin <span class="field__req" aria-hidden="true">*</span></label>
+          <textarea class="field__input" id="d-besoin" name="besoin" rows="5" required minlength="10" aria-describedby="d-besoin-err"></textarea>
+          <span class="field__error" id="d-besoin-err"></span>
+        </div>
+        <div class="form-status" role="status" aria-live="polite"></div>
+        <button class="btn btn--yellow" type="submit">Envoyer ma demande</button>
+      </form>
+
+      <aside class="aside">
+        <div class="coords" id="coordonnees">
+          <h2>Nos coordonnées</h2>
+          <div class="coords__item"><span class="coords__label">Adresse</span><address><span>18 BP 2473 - Abidjan 18</span><span>Treichville, Boulevard Valéry Giscard d'Estaing</span></address></div>
+          <div class="coords__item"><span class="coords__label">Téléphone</span><a href="tel:+2252721756205">27 21 756 205</a><a href="tel:+2252724340340">27 24 340 340</a></div>
+          <div class="coords__item"><span class="coords__label">E-mail</span><a href="mailto:contact@gardians.ci">contact@gardians.ci</a></div>
+          <div class="coords__item"><span class="coords__label">Bureaux</span><span>Du lundi au vendredi, <span data-content="horaires_bureaux"></span></span></div>
+        </div>
+        <!-- Visuel provisoire en attendant la carte définitive des bureaux -->
+        <img class="map-img" src="./images/siege-localisation-1400.jpg" srcset="./images/siege-localisation-700.jpg 700w, ./images/siege-localisation-1400.jpg 1400w" sizes="(min-width: 1200px) 548px, (min-width: 984px) 46vw, 100vw" width="1400" height="945" loading="lazy" alt="Localisation du siège de GARDIAN'S ASSISTANCE à Treichville, Abidjan : plan du quartier et façade du bâtiment">
+        <!-- Carte Google Maps chargée seulement après clic (aucun appel à Google avant). Coordonnées dans js/config.js -->
+        <div class="map-consent" data-map>
+          <p class="map-consent__title">Carte interactive</p>
+          <p class="map-consent__text">La carte est fournie par Google Maps. En l'affichant, vous acceptez que Google reçoive votre adresse IP et dépose des cookies.</p>
+          <div class="map-consent__actions">
+            <button class="btn btn--black btn--sm" type="button" data-map-load hidden>Afficher la carte</button>
+            <a class="link" data-map-link href="https://www.google.com/maps/search/?api=1&amp;query=GARDIAN%27S%20ASSISTANCE%20Treichville%20Abidjan" target="_blank" rel="noopener">Ouvrir dans Google Maps<span class="visually-hidden"> (nouvel onglet)</span></a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- RECRUTEMENT -->
+  <section class="section--grey" id="recrutement">
+    <div class="container split recrutement">
+      <div class="recrutement__text">
+        <span class="eyebrow">Recrutement</span>
+        <h2 class="h2">Rejoignez les équipes de GARDIAN'S ASSISTANCE</h2>
+        <p class="lead">Nous recrutons des agents de sécurité, des chefs de poste et des superviseurs. Vous êtes sérieux, ponctuel et vous avez le sens du service : écrivez-nous.</p>
+        <ul class="checks">
+          <li class="check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg><span>Bonne condition physique et présentation soignée</span></li>
+          <li class="check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg><span>Sens de la vigilance, de la discrétion et du service</span></li>
+          <li class="check"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"></path></svg><span>Expérience ou formation en sécurité appréciée <span data-content="critere_experience"></span></span></li>
+        </ul>
+      </div>
+
+      <form class="form form--card" data-form="candidature" novalidate aria-label="Candidature" enctype="multipart/form-data">
+        <p class="form__note">Les champs marqués <span aria-hidden="true">*</span><span class="visually-hidden">d'un astérisque</span> sont obligatoires.</p>
+        <input type="hidden" name="_subject" value="Candidature - site GARDIAN'S ASSISTANCE">
+        <div class="form__hp" aria-hidden="true"><label>Ne pas remplir <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+        <div class="field">
+          <label class="field__label" for="c-nom">Nom et prénom <span class="field__req" aria-hidden="true">*</span></label>
+          <input class="field__input" id="c-nom" name="nom" type="text" autocomplete="name" required aria-describedby="c-nom-err">
+          <span class="field__error" id="c-nom-err"></span>
+        </div>
+        <div class="field">
+          <label class="field__label" for="c-tel">Téléphone <span class="field__req" aria-hidden="true">*</span></label>
+          <input class="field__input" id="c-tel" name="telephone" type="tel" autocomplete="tel" required data-validate="phone" aria-describedby="c-tel-err">
+          <span class="field__error" id="c-tel-err"></span>
+        </div>
+        <div class="field">
+          <label class="field__label" for="c-poste">Poste recherché</label>
+          <select class="field__input" id="c-poste" name="poste">
+            <option>Agent de sécurité</option>
+            <option>Chef de poste</option>
+            <option>Superviseur</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="field__label" for="c-cv">CV ou lettre de motivation <span class="field__req" aria-hidden="true">*</span></label>
+          <span class="field__hint" id="c-cv-hint" data-cv-hint>Formats PDF, DOC ou DOCX, 5 Mo maximum.</span>
+          <input class="field__input field__input--file" id="c-cv" name="cv" type="file" required data-validate="cv" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" aria-describedby="c-cv-hint c-cv-err">
+          <span class="field__error" id="c-cv-err"></span>
+        </div>
+        <div class="form-status" role="status" aria-live="polite"></div>
+        <button class="btn btn--black" type="submit">Envoyer ma candidature</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- PIED DE PAGE (identique sur toutes les pages) -->
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__col site-footer__intro">
+      <span class="brand">
+        <img src="./images/logo-gardians.jpg" alt="GARDIAN'S" width="88" height="88" loading="lazy">
+        <span class="brand__word">ASSISTANCE</span>
+      </span>
+      <p>Sécurité de personnes et de sites en Côte d'Ivoire. Des agents formés, encadrés et disponibles.</p>
+      <div class="site-footer__socials">
+        <a class="site-footer__social" href="https://www.facebook.com/gardiansassistance.officiel/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (nouvel onglet)"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a class="site-footer__social" href="https://www.linkedin.com/company/gardian-s-assistance/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (nouvel onglet)"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+      </div>
+    </div>
+    <nav class="site-footer__col" aria-label="Services">
+      <h2 class="site-footer__title">Services</h2>
+      <a href="./services.html#gardiennage">Gardiennage de sites</a>
+      <a href="./services.html#protection">Protection de personnes</a>
+      <a href="./services.html#rondes">Rondes et intervention</a>
+      <a href="./services.html#evenementiel">Sécurité événementielle</a>
+    </nav>
+    <nav class="site-footer__col" aria-label="Entreprise">
+      <h2 class="site-footer__title">Entreprise</h2>
+      <a href="./a-propos.html">À propos</a>
+      <a href="./temoignages.html">Témoignages</a>
+      <a href="./contact.html#recrutement">Recrutement</a>
+      <a href="./contact.html#devis">Demander un devis</a>
+      <a href="./contact.html#coordonnees">Contact</a>
+    </nav>
+    <div class="site-footer__col">
+      <h2 class="site-footer__title">Nous joindre</h2>
+      <address class="site-footer__stack"><span>18 BP 2473 - Abidjan 18</span><span>Treichville, Boulevard Valéry Giscard d'Estaing</span></address>
+      <span class="site-footer__stack"><a href="tel:+2252721756205">27 21 756 205</a><a href="tel:+2252724340340">27 24 340 340</a></span>
+      <a href="mailto:contact@gardians.ci">contact@gardians.ci</a>
+    </div>
+  </div>
+  <div class="site-footer__bottom">
+    <div class="container site-footer__bottom-inner">
+      <span>© <span data-content="annee"></span> GARDIAN'S ASSISTANCE. Tous droits réservés. RCCM <span data-content="rccm"></span> - Agrément <span data-content="agrement"></span></span>
+      <span class="site-footer__legal"><a href="./mentions-legales.html">Mentions légales</a><a href="./confidentialite.html">Confidentialité</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="./js/config.js?v=33d64907" defer></script>
+<script src="./js/content.js?v=c53947f3" defer></script>
+<script src="./js/nav.js?v=43ac685e" defer></script>
+<script src="./js/forms.js?v=786e04be" defer></script>
+<script src="./js/map.js?v=ade2c4c1" defer></script>
+</body>
+</html>
