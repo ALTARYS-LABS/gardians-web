@@ -82,11 +82,24 @@
   flex-shrink: 0;
   display: flex;
   align-items: center;
+  gap: 12px;
 }
 
 .nav__logo {
-  height: 44px;
-  width: auto;
+  width: 56px;
+  height: 56px;
+}
+
+/* Logo : image carrée + mot ASSISTANCE avec filet jaune (comme en v2) */
+.brand__word {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.7rem;
+  letter-spacing: 0.28em;
+  color: var(--color-white);
+  border-left: 3px solid var(--color-yellow);
+  padding-left: 12px;
+  line-height: 1.6;
 }
 
 .nav__menu {
@@ -219,10 +232,16 @@
   padding-bottom: 48px;
 }
 
-.footer__brand img {
-  height: 48px;
-  width: auto;
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
   margin-bottom: 16px;
+}
+
+.footer__logo img {
+  width: 88px;
+  height: 88px;
 }
 
 .footer__brand p {
