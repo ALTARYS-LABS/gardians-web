@@ -7,7 +7,7 @@
 
   if (!nav || !toggle || !menu) return;
 
-  // Sticky + dark background on scroll
+  // Sticky + shadow on scroll
   function onScroll() {
     nav.classList.toggle('nav--scrolled', window.scrollY > 60);
   }

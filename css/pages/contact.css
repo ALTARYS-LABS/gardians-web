@@ -149,7 +149,7 @@ a.contact-info-item__value:hover {
 .section-recrutement {
   background: var(--color-gray-light);
   padding: var(--spacing-section) 0;
-  scroll-margin-top: 72px;
+  scroll-margin-top: calc(var(--topbar-height) + var(--nav-height));
 }
 
 .recrutement {
