@@ -105,27 +105,8 @@
 .carte--encart .carte__ville text { display: block; font-size: 22px; }
 .carte--encart .carte__siege text { font-size: 22px; }
 
-/* Carte Google Maps chargée après clic */
-.map-consent {
-  width: 100%;
-  max-width: 520px;
-  background: var(--color-gray-light);
-  border: 1px solid var(--color-gray-mid);
-  border-radius: var(--radius);
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.map-consent__title { font-family: var(--font-heading); font-size: 1.05rem; font-weight: 700; color: var(--color-black); }
-.map-consent__text { font-size: 0.9rem; line-height: 1.55; color: var(--color-text-muted); }
-.map-consent__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 6px; }
-.map-consent .link { color: var(--color-black); text-decoration: underline; font-weight: 500; }
-.map-consent .link:hover { color: var(--color-text-muted); }
-.map-consent.is-loaded { padding: 0; gap: 0; background: var(--color-white); overflow: hidden; }
-.map-consent.is-loaded .map-consent__actions { padding: 12px 16px; margin-top: 0; }
-.map-frame { display: block; width: 100%; height: 340px; border: 0; }
+/* Carte Google Maps : styles communs dans components.css */
+.impl__map .map-consent { max-width: 520px; }
 
 /* Deux colonnes sur grand écran, carte visible pendant le défilement ; carte au-dessus de la liste sinon */
 @media (min-width: 1024px) {

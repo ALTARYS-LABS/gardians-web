@@ -120,6 +120,10 @@
   border-left: 3px solid var(--color-yellow);
 }
 
+/* Colonne droite : image du siège puis carte Google Maps */
+.hero__media { display: flex; flex-direction: column; gap: 24px; }
+.hero__media .map-frame { height: auto; aspect-ratio: 1400 / 945; }
+
 .hero__implantations {
   color: var(--color-white);
   margin-top: 20px;
