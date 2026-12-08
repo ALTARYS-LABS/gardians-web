@@ -1,0 +1,154 @@
+/* Nos implantations : liste des villes cliquables, carte SVG, encart Abidjan et carte Google Maps */
+
+.section-implantations {
+  background: var(--color-white);
+  padding: var(--spacing-section) 0;
+}
+
+.impl {
+  display: grid;
+  gap: 48px;
+  align-items: start;
+}
+
+.impl__text { display: flex; flex-direction: column; gap: 28px; }
+
+.impl__intro {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  line-height: 1.5;
+  font-weight: 600;
+  color: var(--color-black);
+}
+
+.impl__aide { font-size: 0.95rem; color: var(--color-text-muted); margin-top: -16px; }
+
+.villes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+  gap: 12px;
+}
+
+.ville {
+  display: block;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  background: var(--color-gray-light);
+  border: 0;
+  border-left: 3px solid var(--color-yellow);
+  border-radius: 0;
+  padding: 11px 16px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--color-black);
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.ville:hover { background: var(--color-gray-mid); }
+.ville[aria-pressed="true"] { background: var(--color-black); color: var(--color-white); }
+
+.impl__map {
+  border: 1px solid var(--color-gray-mid);
+  border-radius: var(--radius);
+  padding: 24px;
+  background: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Carte SVG */
+.carte { display: block; width: 100%; max-width: 520px; height: auto; overflow: visible; }
+.carte__pays { fill: var(--color-gray-light); stroke: var(--color-black); stroke-width: 2.5; stroke-linejoin: round; }
+.carte__zone { fill: none; stroke: var(--color-black); stroke-width: 2; stroke-dasharray: 6 5; }
+.carte__ville { cursor: pointer; }
+.carte__pin { transition: transform 0.15s; }
+.carte__pin path { fill: var(--color-yellow); stroke: var(--color-black); stroke-width: 1.5; stroke-linejoin: round; }
+.carte__pin circle { fill: rgba(13, 13, 13, 0.35); }
+.carte__ville text { display: none; }
+.carte__ville:hover .carte__pin { transform: scale(1.2); }
+.carte__ville.is-active .carte__pin { transform: scale(1.55); }
+.carte__ville.is-active .carte__pin path { stroke-width: 2; }
+.carte__ville.is-active .carte__pin circle { fill: var(--color-black); }
+
+.carte text {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 32px;
+  fill: var(--color-black);
+  paint-order: stroke;
+  stroke: var(--color-white);
+  stroke-width: 6px;
+  stroke-linejoin: round;
+}
+
+.carte__ville:hover text,
+.carte__ville.is-active text { display: block; }
+.carte__siege rect { fill: var(--color-black); stroke: var(--color-white); stroke-width: 2; }
+.carte__siege text { font-size: 26px; }
+/* Évite le chevauchement avec le nom de la ville choisie */
+.carte.has-active:not(.carte--encart) .carte__siege text { display: none; }
+
+/* Encart : région d'Abidjan, noms toujours affichés */
+.encart { width: 100%; max-width: 520px; border-top: 1px solid var(--color-gray-mid); padding-top: 16px; }
+
+.encart__titre {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-black);
+  margin-bottom: 8px;
+}
+
+.carte--encart { border: 2px dashed var(--color-black); background: #E4EEF5; overflow: hidden; }
+.carte--encart .carte__ville text { display: block; font-size: 22px; }
+.carte--encart .carte__siege text { font-size: 22px; }
+
+/* Carte Google Maps chargée après clic */
+.map-consent {
+  width: 100%;
+  max-width: 520px;
+  background: var(--color-gray-light);
+  border: 1px solid var(--color-gray-mid);
+  border-radius: var(--radius);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.map-consent__title { font-family: var(--font-heading); font-size: 1.05rem; font-weight: 700; color: var(--color-black); }
+.map-consent__text { font-size: 0.9rem; line-height: 1.55; color: var(--color-text-muted); }
+.map-consent__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 6px; }
+.map-consent .link { color: var(--color-black); text-decoration: underline; font-weight: 500; }
+.map-consent .link:hover { color: var(--color-text-muted); }
+.map-consent.is-loaded { padding: 0; gap: 0; background: var(--color-white); overflow: hidden; }
+.map-consent.is-loaded .map-consent__actions { padding: 12px 16px; margin-top: 0; }
+.map-frame { display: block; width: 100%; height: 340px; border: 0; }
+
+/* Deux colonnes sur grand écran, carte visible pendant le défilement ; carte au-dessus de la liste sinon */
+@media (min-width: 1024px) {
+  .impl { grid-template-columns: 1fr 1fr; }
+  .impl__map { position: sticky; top: 96px; }
+}
+
+@media (max-width: 1023px) {
+  .impl { grid-template-columns: 1fr; row-gap: 20px; }
+  .impl__text { display: contents; }
+  .impl__intro { order: 1; }
+  .impl__aide { order: 2; margin-top: -8px; }
+  .impl__map { order: 3; scroll-margin-top: 88px; }
+  .villes { order: 4; margin-top: 8px; }
+}
+
+@media (max-width: 767px) {
+  .impl__intro { font-size: 1.2rem; }
+  .impl__map { padding: 16px; }
+  .villes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
