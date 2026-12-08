@@ -114,3 +114,28 @@
 }
 /* Carte Google Maps : mêmes proportions que l'image "Localisation du siège" */
 .hero__media .map-frame { height: auto; aspect-ratio: 1400 / 945; }
+
+/* Bandeau Nos valeurs */
+.valeurs-band {
+  display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; justify-content: space-between;
+  padding-top: 44px; padding-bottom: 44px;
+}
+.valeurs-band__title {
+  font-size: 15px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--yellow); border-left: 4px solid var(--yellow); padding-left: 12px;
+}
+.valeurs-band__list {
+  list-style: none; margin: 0; padding: 0; flex: 1;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 12px 22px;
+}
+.valeurs-band__item {
+  display: flex; align-items: center; gap: 22px;
+  font-family: var(--font-title); font-weight: 700; font-size: clamp(26px, 2.6vw, 36px);
+  line-height: 1; text-transform: uppercase; letter-spacing: .02em; color: var(--white);
+}
+.valeurs-band__sep { width: 9px; height: 9px; background: var(--yellow); transform: rotate(45deg); display: inline-block; }
+@media (max-width: 767px) {
+  .valeurs-band { flex-direction: column; align-items: flex-start; padding-top: 36px; padding-bottom: 36px; }
+  .valeurs-band__list { justify-content: flex-start; gap: 10px 16px; }
+  .valeurs-band__item { gap: 16px; }
+}
