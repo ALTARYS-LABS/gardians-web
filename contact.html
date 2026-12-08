@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="css/variables.css?v=43f27193">
   <link rel="stylesheet" href="css/base.css?v=1aba721d">
   <link rel="stylesheet" href="css/components.css?v=b581b2c0">
-  <link rel="stylesheet" href="css/pages/contact.css?v=91ec7fbf">
+  <link rel="stylesheet" href="css/pages/contact.css?v=7999f5a1">
 </head>
 <body>
 
@@ -47,7 +47,6 @@
         <li><a href="galerie.html">Galerie</a></li>
         <li><a href="partenaires.html">Partenaires</a></li>
         <li><a href="temoignages.html">Témoignages</a></li>
-        <li><a href="carrieres.html">Carrières</a></li>
         <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
       </ul>
       <a href="contact.html" class="btn btn--primary nav__cta">Nous contacter</a>
@@ -183,6 +182,53 @@
       </div>
     </section>
 
+    <!-- RECRUTEMENT -->
+    <section class="section-recrutement" id="recrutement" aria-labelledby="recrutement-titre">
+      <div class="container recrutement">
+        <div class="recrutement__text">
+          <span class="section-label">RECRUTEMENT</span>
+          <h2 id="recrutement-titre">Rejoignez les équipes de GARDIAN'S ASSISTANCE</h2>
+          <div class="section-underline" aria-hidden="true"></div>
+          <p class="recrutement__intro">Nous recrutons des agents de sécurité, des chefs de poste et des superviseurs. Vous êtes sérieux, ponctuel et vous avez le sens du service : écrivez-nous.</p>
+          <ul class="recrutement__criteres">
+            <li><span class="recrutement__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></span>Bonne condition physique et présentation soignée</li>
+            <li><span class="recrutement__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></span>Sens de la vigilance, de la discrétion et du service</li>
+            <li><span class="recrutement__check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></span>Expérience ou formation en sécurité appréciée</li>
+          </ul>
+        </div>
+
+        <!-- TODO: formulaire statique, à connecter à un service d'envoi (Formspree ou équivalent) -->
+        <form class="candidature-form" id="candidature-form" novalidate aria-labelledby="candidature-titre" enctype="multipart/form-data">
+          <h3 id="candidature-titre">Envoyer ma candidature</h3>
+          <p class="candidature-form__note">Tous les champs sauf le poste sont obligatoires.</p>
+          <div class="form-group">
+            <label for="c-nom">Nom et prénom</label>
+            <input type="text" id="c-nom" name="nom" required autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label for="c-tel">Téléphone</label>
+            <input type="tel" id="c-tel" name="telephone" required autocomplete="tel">
+          </div>
+          <div class="form-group">
+            <label for="c-poste">Poste recherché</label>
+            <select id="c-poste" name="poste">
+              <option>Agent de sécurité</option>
+              <option>Chef de poste</option>
+              <option>Superviseur</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="c-cv">CV ou lettre de motivation</label>
+            <span class="form-hint" id="c-cv-hint">Formats PDF, DOC ou DOCX, 5 Mo maximum.</span>
+            <input type="file" id="c-cv" name="cv" required aria-describedby="c-cv-hint" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Envoyer ma candidature</button>
+          <div class="form-status" id="candidature-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
   </main>
 
   <!-- FOOTER -->
@@ -216,8 +262,8 @@
           <li><a href="galerie.html">Galerie</a></li>
           <li><a href="partenaires.html">Partenaires</a></li>
           <li><a href="temoignages.html">Témoignages</a></li>
-          <li><a href="carrieres.html">Carrières</a></li>
           <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html#recrutement">Recrutement</a></li>
         </ul>
       </nav>
       <div class="footer__contact">
@@ -236,6 +282,6 @@
   </footer>
 
   <script src="js/nav.js?v=bb71f637"></script>
-  <script src="js/contact-form.js?v=145e6084"></script>
+  <script src="js/contact-form.js?v=e58f5f11"></script>
 </body>
 </html>
