@@ -64,6 +64,7 @@
 
 .gallery-item__img-wrapper img {
   width: 100%;
+  height: auto;
   display: block;
   transition: transform 0.4s ease;
 }
@@ -72,23 +73,6 @@
   transform: scale(1.04);
 }
 
-/* Placeholder for missing images */
-.gallery-item__placeholder {
-  width: 100%;
-  background: var(--color-dark);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #444;
-  font-family: var(--font-body);
-  font-size: 0.7rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.gallery-item__placeholder--tall    { aspect-ratio: 3 / 4; }
-.gallery-item__placeholder--normal  { aspect-ratio: 4 / 3; }
-.gallery-item__placeholder--square  { aspect-ratio: 1; }
 
 /* Overlay */
 .gallery-item__overlay {
@@ -104,7 +88,11 @@
 }
 
 .gallery-item__category {
-  color: var(--color-yellow);
+  align-self: flex-start;
+  background: var(--color-yellow);
+  color: var(--color-black);
+  padding: 4px 8px;
+  border-radius: var(--radius);
   font-size: 0.65rem;
   text-transform: uppercase;
   letter-spacing: 0.15em;
