@@ -33,8 +33,8 @@
   <link rel="stylesheet" href="css/reset.css?v=f69804eb">
   <link rel="stylesheet" href="css/variables.css?v=43f27193">
   <link rel="stylesheet" href="css/base.css?v=1aba721d">
-  <link rel="stylesheet" href="css/components.css?v=65f73234">
-  <link rel="stylesheet" href="css/pages/home.css?v=76c787d8">
+  <link rel="stylesheet" href="css/components.css?v=b581b2c0">
+  <link rel="stylesheet" href="css/pages/home.css?v=80983ab8">
   <!-- Schema.org -->
   <script type="application/ld+json">
   {
@@ -121,15 +121,26 @@
           </div>
           <a href="a-propos.html#implantations" class="link-arrow hero__implantations">Voir nos implantations →</a>
         </div>
-        <!-- Right column: image with L-corner frame -->
-        <div class="hero__image-frame">
-          <span class="corner-tr" aria-hidden="true"></span>
-          <span class="corner-bl" aria-hidden="true"></span>
-          <img class="hero__image" src="./images/siege-localisation-1400.jpg"
-               srcset="./images/siege-localisation-700.jpg 700w, ./images/siege-localisation-1400.jpg 1400w"
-               sizes="(min-width: 1200px) 560px, (min-width: 768px) 48vw, 100vw"
-               width="1400" height="945" fetchpriority="high"
-               alt="Localisation du siège de GARDIAN'S ASSISTANCE à Treichville, Abidjan : plan du quartier et façade du bâtiment">
+        <!-- Right column: image with L-corner frame, then Google Maps widget -->
+        <div class="hero__media">
+          <div class="hero__image-frame">
+            <span class="corner-tr" aria-hidden="true"></span>
+            <span class="corner-bl" aria-hidden="true"></span>
+            <img class="hero__image" src="./images/siege-localisation-1400.jpg"
+                 srcset="./images/siege-localisation-700.jpg 700w, ./images/siege-localisation-1400.jpg 1400w"
+                 sizes="(min-width: 1200px) 560px, (min-width: 768px) 48vw, 100vw"
+                 width="1400" height="945" fetchpriority="high"
+                 alt="Localisation du siège de GARDIAN'S ASSISTANCE à Treichville, Abidjan : plan du quartier et façade du bâtiment">
+          </div>
+          <!-- Carte Google Maps chargée seulement après clic (aucun appel à Google avant) -->
+          <div class="map-consent" data-map data-map-query="GARDIAN'S ASSISTANCE Treichville Abidjan">
+            <p class="map-consent__title">Carte interactive</p>
+            <p class="map-consent__text">La carte est fournie par Google Maps. En l'affichant, vous acceptez que Google reçoive votre adresse IP et dépose des cookies.</p>
+            <div class="map-consent__actions">
+              <button class="btn btn--primary" type="button" data-map-load hidden>Afficher la carte</button>
+              <a class="link" data-map-link href="https://www.google.com/maps/search/?api=1&amp;query=GARDIAN%27S%20ASSISTANCE%20Treichville%20Abidjan" target="_blank" rel="noopener">Ouvrir dans Google Maps<span class="sr-only"> (nouvel onglet)</span></a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -336,5 +347,6 @@
   </footer>
 
   <script src="js/nav.js?v=bb71f637"></script>
+  <script src="js/map.js?v=9a4ed6c8" defer></script>
 </body>
 </html>
