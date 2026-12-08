@@ -20,6 +20,8 @@
   --spacing-section: 80px;
   --container-max:   1200px;
   --container-pad:   24px;
+  --topbar-height:   36px;
+  --nav-height:      72px;
 
   /* Breakpoints (reference only - use in media queries) */
   --bp-sm: 480px;

@@ -8,7 +8,7 @@
   min-height: 100vh;
   display: flex;
   align-items: center;
-  padding-top: 72px;
+  padding-top: calc(var(--topbar-height) + var(--nav-height));
 }
 
 .hero__inner {

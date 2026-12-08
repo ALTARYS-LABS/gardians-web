@@ -119,7 +119,7 @@
   .impl__text { display: contents; }
   .impl__intro { order: 1; }
   .impl__aide { order: 2; margin-top: -8px; }
-  .impl__map { order: 3; scroll-margin-top: 88px; }
+  .impl__map { order: 3; scroll-margin-top: calc(var(--topbar-height) + 88px); }
   .villes { order: 4; margin-top: 8px; }
 }
 

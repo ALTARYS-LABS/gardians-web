@@ -78,7 +78,7 @@
 }
 
 /* Bloc implantations (styles dans implantations.css) : ajustements pour le fond gris */
-.section-presence { scroll-margin-top: 72px; }
+.section-presence { scroll-margin-top: calc(var(--topbar-height) + var(--nav-height)); }
 .section-presence .impl { margin-top: 40px; text-align: left; }
 .section-presence .ville { background: var(--color-white); }
 .section-presence .ville:hover { background: var(--color-gray-mid); }
