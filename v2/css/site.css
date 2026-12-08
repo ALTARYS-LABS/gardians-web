@@ -257,6 +257,14 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .site-footer__intro p { font-size: 16px; line-height: 1.6; }
 .site-footer .brand img { width: 88px; height: 88px; }
 .site-footer .brand__word { color: var(--white); }
+.site-footer__socials { display: flex; gap: 8px; }
+.site-footer__social {
+  display: flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border-radius: var(--radius);
+  background: var(--line-dark); color: var(--white);
+  transition: background-color .2s ease, color .2s ease;
+}
+.site-footer__social:hover { background: var(--yellow); color: var(--black); text-decoration: none; }
 .site-footer__title {
   font-weight: 700; color: var(--white); letter-spacing: .08em; text-transform: uppercase; font-size: 14px;
 }
