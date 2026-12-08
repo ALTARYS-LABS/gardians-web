@@ -92,6 +92,11 @@
   line-height: 1.5;
 }
 
+a.contact-info-item__value {
+  min-height: 24px;
+  padding: 3px 0;
+}
+
 a.contact-info-item__value:hover {
   color: var(--color-yellow);
   transition: color var(--transition);
@@ -115,7 +120,7 @@ a.contact-info-item__value:hover {
 }
 
 .contact-map-placeholder p {
-  color: var(--color-text-muted);
+  color: #9A9A9A;
   font-size: 0.75rem;
 }
 

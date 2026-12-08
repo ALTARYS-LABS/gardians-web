@@ -299,6 +299,9 @@
 .footer__contact ul li a {
   color: rgba(255, 255, 255, 0.7);
   transition: color var(--transition);
+  display: inline-block;
+  min-height: 24px;
+  padding: 3px 0;
 }
 
 .footer__contact ul li a:hover { color: var(--color-yellow); }
@@ -310,7 +313,7 @@
 }
 
 .footer__bottom p {
-  color: rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.6);
   font-size: 0.8rem;
 }
 

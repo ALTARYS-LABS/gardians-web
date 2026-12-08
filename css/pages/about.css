@@ -79,7 +79,7 @@
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 0.85rem;
-  color: var(--color-yellow);
+  color: var(--color-black);
   margin-bottom: 4px;
 }
 
@@ -202,3 +202,15 @@
 
   .cities-grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Sur fond clair, le jaune seul est illisible : texte noir et filet jaune */
+.section-history .section-label,
+.section-presence .section-label,
+.section-legal .section-label {
+  color: var(--color-black);
+  border-left: 3px solid var(--color-yellow);
+  padding-left: 10px;
+  width: fit-content;
+}
+
+.section-presence .section-label.text-center { margin-left: auto; margin-right: auto; }
