@@ -1,11 +1,11 @@
-# PROMPT — GARDIAN'S ASSISTANCE Website Build
-## Claude Code Prompt · Static Site · v2.0 (maquettes Claude Design intégrées)
+# PROMPT - GARDIAN'S ASSISTANCE Website Build
+## Claude Code Prompt | Static Site | v2.0 (maquettes Claude Design intégrées)
 
 ---
 
 ## 0. MISSION
 
-Construire le site vitrine statique complet de GARDIAN'S ASSISTANCE — entreprise de sécurité privée agréée en Côte d'Ivoire — en HTML5 + CSS3 + Vanilla JS pur, sans aucun framework, déployable sur GitHub Pages.
+Construire le site vitrine statique complet de GARDIAN'S ASSISTANCE - entreprise de sécurité privée agréée en Côte d'Ivoire - en HTML5 + CSS3 + Vanilla JS pur, sans aucun framework, déployable sur GitHub Pages.
 
 Le site doit être fidèle pixel-for-pixel aux maquettes Claude Design fournies.
 
@@ -74,17 +74,17 @@ Google Fonts à importer : `Montserrat:wght@600;700` + `Inter:wght@400;500`
 - Aucun dégradé (gradient)
 - `border-radius` max 4px sur tous les éléments
 - Underline décoratif jaune sous les H2 de section : `width: 40px; height: 3px; background: var(--color-yellow); margin-top: 12px`
-- Icônes : SVG inline ou `<img>` SVG — style outline, couleur `currentColor` ou jaune
+- Icônes : SVG inline ou `<img>` SVG - style outline, couleur `currentColor` ou jaune
 - Placeholder images : `background: var(--color-dark); display: flex; align-items: center; justify-content: center; color: var(--color-text-muted); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase`
 
 ---
 
-## 3. COMPANY DATA (données confirmées — NE PAS MODIFIER)
+## 3. COMPANY DATA (données confirmées - NE PAS MODIFIER)
 
 ```
 Raison sociale       : GARDIAN'S ASSISTANCE
 Fondée               : 1998, par M. CANDAS Frédéric
-Forme juridique      : Société à Responsabilité Limitée (SARL) — créée 2003
+Forme juridique      : Société à Responsabilité Limitée (SARL) - créée 2003
 Gérant               : M. CANDAS Frédéric
 Effectif             : 1 285 collaborateurs
 Capital social       : 130 000 000 F CFA
@@ -93,8 +93,8 @@ Agrément             : N° 134/MEMIS/CAB du 02/04/2014 (Ministère de l'Intéri
 N° CNPS              : 90 100
 RC                   : CI-ABJ-2013-M-128888
 Compte contribuable  : 0304254 V
-Adresse              : 18 BP 2473 — Abidjan 18, Treichville, Bd FH Boigny
-GPS                  : 5°18'21"N · 4°1'1"W
+Adresse              : 18 BP 2473 - Abidjan 18, Treichville, Bd FH Boigny
+GPS                  : 5°18'21"N | 4°1'1"W
 Téléphone 1          : 27 21 756 205
 Téléphone 2          : 27 24 340 340
 WhatsApp             : https://wa.me/2252724340340
@@ -231,17 +231,17 @@ gardians-web/
       <ul role="list">
         <li>
           <!-- SVG pin icon -->
-          18 BP 2473 — Abidjan 18<br>Treichville, Bd FH Boigny
+          18 BP 2473 - Abidjan 18<br>Treichville, Bd FH Boigny
         </li>
         <li><!-- SVG phone --> 27 21 756 205<br>27 24 340 340</li>
         <li><!-- SVG mail --> contact@gardians.ci</li>
-        <li><!-- SVG WA --> WhatsApp · 27 21 756 205</li>
+        <li><!-- SVG WA --> WhatsApp | 27 21 756 205</li>
       </ul>
     </div>
   </div>
 
   <div class="footer__bottom">
-    <p>© 2024 GARDIAN'S ASSISTANCE — Tous droits réservés</p>
+    <p>© 2024 GARDIAN'S ASSISTANCE - Tous droits réservés</p>
   </div>
 </footer>
 ```
@@ -290,7 +290,7 @@ gardians-web/
 
 **Style :**
 - Fond : `var(--color-black)`
-- Breadcrumb : `color: var(--color-yellow)`, font-size 0.85rem — le lien "Accueil" est cliquable, le span final est blanc
+- Breadcrumb : `color: var(--color-yellow)`, font-size 0.85rem - le lien "Accueil" est cliquable, le span final est blanc
 - H1 : Montserrat Bold, blanc, ≥ 2.5rem
 - `.section-underline` : `width: 40px; height: 3px; background: var(--color-yellow); margin-top: 12px`
 - Padding : 60px top, 60px bottom
@@ -332,9 +332,9 @@ Appliqué sous tous les H2 de section :
 
 ## 6. SPÉCIFICATIONS PAR PAGE
 
-### 6.1 index.html — Accueil
+### 6.1 index.html - Accueil
 
-**`<title>`** : `GARDIAN'S ASSISTANCE — Sécurité privée agréée en Côte d'Ivoire`
+**`<title>`** : `GARDIAN'S ASSISTANCE - Sécurité privée agréée en Côte d'Ivoire`
 **`<meta description>`** : `Prestataire de sécurité privée agréé depuis 1998. Gardiennage, vidéosurveillance, géolocalisation, contrôle d'accès. 1 285 agents dans 15+ villes.`
 
 #### Section : Hero (`.hero`)
@@ -344,7 +344,7 @@ Appliqué sous tous les H2 de section :
 
 **Gauche :**
 ```html
-<span class="hero__badge">SÉCURITÉ PRIVÉE AGRÉÉE · CÔTE D'IVOIRE</span>
+<span class="hero__badge">SÉCURITÉ PRIVÉE AGRÉÉE | CÔTE D'IVOIRE</span>
 <h1 class="hero__title">Votre sécurité,<br>notre priorité.</h1>
 <p class="hero__sub">Prestataire agréé depuis 1998. 1 285 collaborateurs déployés dans 15+ villes en Côte d'Ivoire.</p>
 <div class="hero__ctas">
@@ -364,7 +364,7 @@ Appliqué sous tous les H2 de section :
   <div class="hero__image-placeholder">PHOTO ÉQUIPE / TERRAIN</div>
 </div>
 ```
-- `.hero__image-frame` : border corners style — 4 coins en L jaune via CSS `::before`/`::after` ou bordures partielles. Pas de border-radius.
+- `.hero__image-frame` : border corners style - 4 coins en L jaune via CSS `::before`/`::after` ou bordures partielles. Pas de border-radius.
 - Placeholder : fond `#2A2A2A`, aspect-ratio 4/3
 
 #### Section : Stats bar (`.stats-bar`)
@@ -455,8 +455,8 @@ CTA bas de section :
 </div>
 <p class="asap-stores">
   Disponible sur
-  <a href="#">App Store</a> ·
-  <a href="#">Google Play</a> ·
+  <a href="#">App Store</a> |
+  <a href="#">Google Play</a> |
   <a href="#">Windows Store</a>
 </p>
 ```
@@ -484,9 +484,9 @@ CTA bas de section :
 
 ---
 
-### 6.2 a-propos.html — À propos
+### 6.2 a-propos.html - À propos
 
-**`<title>`** : `À propos — GARDIAN'S ASSISTANCE | Histoire, agrément et présence nationale`
+**`<title>`** : `À propos - GARDIAN'S ASSISTANCE | Histoire, agrément et présence nationale`
 **`<meta description>`** : `Fondée en 1998 par M. CANDAS Frédéric, GARDIAN'S ASSISTANCE est agréée par le Ministère de l'Intérieur. SARL de 130M F CFA de capital, 1 285 agents dans 15+ villes.`
 
 #### Section : Page Hero
@@ -511,7 +511,7 @@ CTA bas de section :
 
 - `.section-label` : `color: var(--color-yellow)`, uppercase, 0.75rem, letter-spacing 0.2em, Montserrat SemiBold, margin-bottom 8px, display block
 
-**Droite — stat cards empilées :**
+**Droite - stat cards empilées :**
 ```html
 <div class="history-stats">
   <div class="history-stat history-stat--dark">
@@ -616,9 +616,9 @@ CTA bas de section :
 
 ---
 
-### 6.3 services.html — Nos Services
+### 6.3 services.html - Nos Services
 
-**`<title>`** : `Nos Services — GARDIAN'S ASSISTANCE | Gardiennage, Vidéosurveillance, Géolocalisation`
+**`<title>`** : `Nos Services - GARDIAN'S ASSISTANCE | Gardiennage, Vidéosurveillance, Géolocalisation`
 **`<meta description>`** : `Gardiennage, vidéosurveillance, géolocalisation, contrôle d'accès, téléassistance, protection rapprochée, rondes, sécurité événementielle, conseil & audit. Application ASAP.`
 
 #### Section : Page Hero
@@ -754,9 +754,9 @@ CTA bas de section :
 
 ---
 
-### 6.4 galerie.html — Galerie
+### 6.4 galerie.html - Galerie
 
-**`<title>`** : `Galerie — GARDIAN'S ASSISTANCE | Équipes, Équipements, Formations, Événements`
+**`<title>`** : `Galerie - GARDIAN'S ASSISTANCE | Équipes, Équipements, Formations, Événements`
 **`<meta description>`** : `Découvrez nos équipes sur le terrain, nos équipements de sécurité, nos formations et événements. Photos authentiques de GARDIAN'S ASSISTANCE en Côte d'Ivoire.`
 
 #### Section : Page Hero
@@ -821,7 +821,7 @@ CTA bas de section :
 | terrain | Véhicule de patrouille | normale |
 | evenements | Cérémonie de remise de diplômes | normale |
 | formations | Formation des agents | normale |
-| terrain | Siège GARDIAN'S — Treichville | grande |
+| terrain | Siège GARDIAN'S - Treichville | grande |
 | terrain | (placeholder) | normale |
 | evenements | Démonstration ASAP | normale |
 | equipements | Matériel de contrôle d'accès | normale |
@@ -841,9 +841,9 @@ CTA bas de section :
 
 ---
 
-### 6.5 temoignages.html — Témoignages
+### 6.5 temoignages.html - Témoignages
 
-**`<title>`** : `Témoignages — GARDIAN'S ASSISTANCE | Avis de nos clients`
+**`<title>`** : `Témoignages - GARDIAN'S ASSISTANCE | Avis de nos clients`
 **`<meta description>`** : `Découvrez ce que disent nos clients : banques, industries, sites miniers, pharmaceutiques, événements en Côte d'Ivoire. GARDIAN'S ASSISTANCE, partenaire de confiance depuis 1998.`
 
 #### Section : Page Hero
@@ -868,7 +868,7 @@ CTA bas de section :
     <footer class="testimonial-featured__attribution">
       <div class="testimonial-featured__bar" aria-hidden="true"></div>
       <p class="testimonial-featured__name">Koffi N'Guessan</p>
-      <p class="testimonial-featured__role">Directeur des Opérations · CIPREL</p>
+      <p class="testimonial-featured__role">Directeur des Opérations | CIPREL</p>
     </footer>
   </div>
 </section>
@@ -893,7 +893,7 @@ CTA bas de section :
   <hr class="testimonial-card__divider">
   <footer>
     <p class="testimonial-card__name">Aicha Traoré</p>
-    <p class="testimonial-card__role">Responsable Sûreté · NSIA Banque</p>
+    <p class="testimonial-card__role">Responsable Sûreté | NSIA Banque</p>
   </footer>
 </article>
 ```
@@ -907,17 +907,17 @@ CTA bas de section :
 
 **9 témoignages (<!-- AI-generated, to be reviewed by client -->) :**
 
-| # | Nom | Rôle · Entreprise | Extrait |
+| # | Nom | Rôle - Entreprise | Extrait |
 |---|---|---|---|
-| 1 | Aicha Traoré | Responsable Sûreté · NSIA Banque | Protection de nos agences et de nos distributeurs sur tout le territoire : un service fiable, des équipes formées et une vraie culture du risque. |
-| 2 | Marc Aké | Directeur Logistique · Touton | La surveillance de nos entrepôts de cacao et le suivi géolocalisé de nos convois nous ont permis de réduire considérablement les pertes. |
-| 3 | Jean-Paul Mensah | Coordinateur Sécurité · CICR | Discrétion, professionnalisme et sens des responsabilités : la protection de nos locaux et de nos missions est entre de bonnes mains. |
-| 4 | Ibrahim Diallo | Chef de Chantier · Bouygues | Sur nos chantiers, le gardiennage GARDIAN'S est irréprochable. Présence constante, rondes régulières et zéro intrusion depuis le début de notre collaboration. |
-| 5 | Fatou Camara | Directrice Générale · Eurolait | La géolocalisation de notre flotte et la protection de notre usine ont transformé notre gestion de la sécurité. Un accompagnement de qualité. |
-| 6 | Yao Kouamé | Responsable HSE · SOTACI | Le contrôle d'accès installé sur notre usine est performant et parfaitement adapté à nos contraintes industrielles. Service technique très à l'écoute. |
-| 7 | Hervé Bamba | Directeur de Site · Mine Ivoire | Sécuriser un site minier isolé est un vrai défi. GARDIAN'S l'a relevé avec des équipes aguerries et une organisation sans faille. |
-| 8 | Aminata Koné | Pharmacien Responsable · Tridem Pharma | La surveillance de nos dépôts pharmaceutiques exige une vigilance absolue. Les équipes GARDIAN'S sont à la hauteur de cette exigence. |
-| 9 | Sophie Lefèvre | Responsable Escale Abidjan · Air France | L'application ASAP a séduit nos équipes en escale : une assistance immédiate, où qu'elles soient. Un vrai plus pour notre sérénité. |
+| 1 | Aicha Traoré | Responsable Sûreté - NSIA Banque | Protection de nos agences et de nos distributeurs sur tout le territoire : un service fiable, des équipes formées et une vraie culture du risque. |
+| 2 | Marc Aké | Directeur Logistique - Touton | La surveillance de nos entrepôts de cacao et le suivi géolocalisé de nos convois nous ont permis de réduire considérablement les pertes. |
+| 3 | Jean-Paul Mensah | Coordinateur Sécurité - CICR | Discrétion, professionnalisme et sens des responsabilités : la protection de nos locaux et de nos missions est entre de bonnes mains. |
+| 4 | Ibrahim Diallo | Chef de Chantier - Bouygues | Sur nos chantiers, le gardiennage GARDIAN'S est irréprochable. Présence constante, rondes régulières et zéro intrusion depuis le début de notre collaboration. |
+| 5 | Fatou Camara | Directrice Générale - Eurolait | La géolocalisation de notre flotte et la protection de notre usine ont transformé notre gestion de la sécurité. Un accompagnement de qualité. |
+| 6 | Yao Kouamé | Responsable HSE - SOTACI | Le contrôle d'accès installé sur notre usine est performant et parfaitement adapté à nos contraintes industrielles. Service technique très à l'écoute. |
+| 7 | Hervé Bamba | Directeur de Site - Mine Ivoire | Sécuriser un site minier isolé est un vrai défi. GARDIAN'S l'a relevé avec des équipes aguerries et une organisation sans faille. |
+| 8 | Aminata Koné | Pharmacien Responsable - Tridem Pharma | La surveillance de nos dépôts pharmaceutiques exige une vigilance absolue. Les équipes GARDIAN'S sont à la hauteur de cette exigence. |
+| 9 | Sophie Lefèvre | Responsable Escale Abidjan - Air France | L'application ASAP a séduit nos équipes en escale : une assistance immédiate, où qu'elles soient. Un vrai plus pour notre sérénité. |
 
 #### CTA Banner Témoignages
 
@@ -927,9 +927,9 @@ CTA bas de section :
 
 ---
 
-### 6.6 contact.html — Contactez-nous
+### 6.6 contact.html - Contactez-nous
 
-**`<title>`** : `Contact — GARDIAN'S ASSISTANCE | Demande de devis, Treichville Abidjan`
+**`<title>`** : `Contact - GARDIAN'S ASSISTANCE | Demande de devis, Treichville Abidjan`
 **`<meta description>`** : `Contactez GARDIAN'S ASSISTANCE pour un devis de gardiennage, vidéosurveillance ou protection. Treichville, Abidjan. Tél : 27 21 756 205. Email : contact@gardians.ci.`
 
 #### Section : Page Hero
@@ -941,7 +941,7 @@ CTA bas de section :
 - Fond : `var(--color-white)`
 - Layout : `grid-template-columns: 55fr 45fr; gap: 60px`
 
-**Gauche — Formulaire :**
+**Gauche - Formulaire :**
 
 ```html
 <div class="contact-form-wrapper">
@@ -1012,7 +1012,7 @@ CTA bas de section :
 .form-group textarea.error { border-color: #D32F2F; }
 ```
 
-**Droite — Coordonnées (card sombre) :**
+**Droite - Coordonnées (card sombre) :**
 
 ```html
 <div class="contact-info-card">
@@ -1023,7 +1023,7 @@ CTA bas de section :
       <span class="contact-info-item__icon contact-info-item__icon--address"><!-- SVG pin --></span>
       <div>
         <span class="contact-info-item__label">Adresse</span>
-        <span class="contact-info-item__value">18 BP 2473 — Abidjan 18<br>Treichville, Bd FH Boigny</span>
+        <span class="contact-info-item__value">18 BP 2473 - Abidjan 18<br>Treichville, Bd FH Boigny</span>
       </div>
     </li>
     <li class="contact-info-item">
@@ -1052,14 +1052,14 @@ CTA bas de section :
       <span class="contact-info-item__icon"><!-- SVG clock/location --></span>
       <div>
         <span class="contact-info-item__label">Coordonnées GPS</span>
-        <span class="contact-info-item__value">5°18'21"N · 4°1'1"W</span>
+        <span class="contact-info-item__value">5°18'21"N | 4°1'1"W</span>
       </div>
     </li>
   </ul>
 
-  <div class="contact-map-placeholder" role="img" aria-label="Carte — Treichville, Bd FH Boigny, Abidjan">
+  <div class="contact-map-placeholder" role="img" aria-label="Carte - Treichville, Bd FH Boigny, Abidjan">
     <svg width="32" height="32" viewBox="0 0 24 24"><!-- SVG pin jaune --></svg>
-    <p>Carte interactive — GPS 5°18'21"N 4°1'1"W</p>
+    <p>Carte interactive - GPS 5°18'21"N 4°1'1"W</p>
   </div>
 </div>
 ```
@@ -1085,7 +1085,7 @@ a.contact-info-item__value:hover { color: var(--color-yellow); }
 - Validation avant soumission : champs `required` non vides, email format valide
 - Affichage messages d'erreur inline sous chaque champ invalide
 - Sur submit valide : désactive bouton + affiche message "Votre message a été envoyé." dans `.form-status`
-- ⚠️ Le formulaire est statique — pas de backend. Intégration Formspree/Netlify Forms à prévoir.
+- ⚠️ Le formulaire est statique - pas de backend. Intégration Formspree/Netlify Forms à prévoir.
 
 ---
 
@@ -1248,12 +1248,12 @@ Le logo GARDIAN'S ASSISTANCE visible dans les captures comprend :
 ## 12. DELIVERABLES CHECKLIST
 
 ```
-□ index.html          — conforme maquette (hero + stats + 6 services + ASAP + CTA)
-□ a-propos.html       — conforme maquette (histoire + stats + villes + légal)
-□ services.html       — conforme maquette (9 services + ASAP étendu)
-□ galerie.html        — conforme maquette (tabs filter + masonry 14 items)
-□ temoignages.html    — conforme maquette (featured + grille 9 tém.)
-□ contact.html        — conforme maquette (form 2×2 + coordonnées card)
+□ index.html          - conforme maquette (hero + stats + 6 services + ASAP + CTA)
+□ a-propos.html       - conforme maquette (histoire + stats + villes + légal)
+□ services.html       - conforme maquette (9 services + ASAP étendu)
+□ galerie.html        - conforme maquette (tabs filter + masonry 14 items)
+□ temoignages.html    - conforme maquette (featured + grille 9 tém.)
+□ contact.html        - conforme maquette (form 2×2 + coordonnées card)
 □ css/reset.css
 □ css/variables.css
 □ css/base.css

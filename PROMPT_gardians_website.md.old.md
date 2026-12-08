@@ -1,4 +1,4 @@
-# GARDIAN'S ASSISTANCE — Static Website Build
+# GARDIAN'S ASSISTANCE - Static Website Build
 
 ## Mission
 Build a complete static multi-page website (pure HTML/CSS/JS, no framework) for **GARDIAN'S ASSISTANCE**, a private security company based in Abidjan, Côte d'Ivoire. The site will be hosted on GitHub Pages at: https://github.com/ALTARYS-LABS/gardians-web
@@ -15,8 +15,8 @@ Build a complete static multi-page website (pure HTML/CSS/JS, no framework) for 
 - Light Gray (backgrounds): `#F5F5F5`
 
 **Typography:**
-- Headings: `Montserrat` (Bold/SemiBold) — Google Fonts
-- Body: `Inter` (Regular/Medium) — Google Fonts
+- Headings: `Montserrat` (Bold/SemiBold) - Google Fonts
+- Body: `Inter` (Regular/Medium) - Google Fonts
 - Style: Modern, minimal, high-contrast. No gradients. No rounded corners excess. Clean whitespace.
 
 **Logo:**
@@ -67,7 +67,7 @@ Build a complete static multi-page website (pure HTML/CSS/JS, no framework) for 
 
 ---
 
-## Company Data (use exactly — do not infer or fabricate)
+## Company Data (use exactly - do not infer or fabricate)
 
 **Company:**
 - Raison sociale: GARDIAN'S ASSISTANCE
@@ -82,8 +82,8 @@ Build a complete static multi-page website (pure HTML/CSS/JS, no framework) for 
 - Certifications: SGS
 
 **Contact:**
-- Adresse: 18BP 2473 — ABIDJAN 18, Treichville, Bd FH BOIGNY
-- GPS: 5°18'21"N — 4°1'1"W
+- Adresse: 18BP 2473 - ABIDJAN 18, Treichville, Bd FH BOIGNY
+- GPS: 5°18'21"N - 4°1'1"W
 - Téléphone: 27 21 756 205 / 27 24 340 340
 - WhatsApp: 27 24 340 340 → link: `https://wa.me/2252724340340`
 - Email: contact@gardians.ci
@@ -102,39 +102,39 @@ Build a complete static multi-page website (pure HTML/CSS/JS, no framework) for 
 6. Matériel de sécurité
 7. Protection rapprochée
 8. Audit de sécurité
-9. **Application ASAP** (9th service, depuis 2017) — application smartphone (iOS / Android / Windows Store) permettant aux abonnés de demander une assistance en tout lieu et à tout moment. Quatre fonctions : bouton d'urgence, bouton sécurité, bouton médical, bouton autres services. Inclut aussi l'activation/désactivation de l'alarme domicile.
+9. **Application ASAP** (9th service, depuis 2017) - application smartphone (iOS / Android / Windows Store) permettant aux abonnés de demander une assistance en tout lieu et à tout moment. Quatre fonctions : bouton d'urgence, bouton sécurité, bouton médical, bouton autres services. Inclut aussi l'activation/désactivation de l'alarme domicile.
 
 **Geographic presence (Côte d'Ivoire):**
 Abidjan (siège), San Pedro (agence), Korhogo, Issia, Adzopé, Yamoussoukro, Abengourou, Tiassalé, Bonoua, Bongo, Tanda, Agnibilékrou, Bettié, Bouaflé, Grand Lahou.
 
 ---
 
-## Pages — Detailed Specifications
+## Pages - Detailed Specifications
 
-### All pages — Shared elements
+### All pages - Shared elements
 
 **Navbar (sticky):**
 - Left: logo
-- Center: nav links — Accueil | À propos | Services | Galerie | Partenaires | Témoignages | Blog | Carrières | Contact
+- Center: nav links - Accueil | À propos | Services | Galerie | Partenaires | Témoignages | Blog | Carrières | Contact
 - Right: CTA button "Nous contacter" (yellow background `#F5C400`, black text)
 - Mobile: hamburger icon → full-screen overlay menu
 - Active page link underlined in yellow
 
 **Footer:**
 - 3 columns: (1) Logo + tagline + social icons (Facebook, LinkedIn, WhatsApp), (2) Navigation links, (3) Contact info
-- Bottom bar: `© 2024 GARDIAN'S ASSISTANCE — Tous droits réservés`
+- Bottom bar: `© 2024 GARDIAN'S ASSISTANCE - Tous droits réservés`
 - Background: `#0D0D0D`, text: `#FFFFFF`
 
 ---
 
-### index.html — Accueil
+### index.html - Accueil
 
 **Hero section:**
 - Full-width, dark background (`#0D0D0D`)
 - Headline: `Votre sécurité, notre priorité.`
-- Subline: `GARDIAN'S ASSISTANCE — Prestataire de sécurité privée agréé depuis 1998, présent dans toute la Côte d'Ivoire.`
+- Subline: `GARDIAN'S ASSISTANCE - Prestataire de sécurité privée agréé depuis 1998, présent dans toute la Côte d'Ivoire.`
 - Two CTAs: "Découvrir nos services" (yellow button) + "Nous contacter" (outlined white button)
-- No stock photos — pure CSS geometric dark background with subtle yellow accent line
+- No stock photos - pure CSS geometric dark background with subtle yellow accent line
 
 **Services summary (6 cards grid):**
 - Show 6 of the 9 services with inline SVG icon, name, one-line description
@@ -153,7 +153,7 @@ Abidjan (siège), San Pedro (agence), Korhogo, Issia, Adzopé, Yamoussoukro, Abe
 
 ---
 
-### a-propos.html — À propos
+### a-propos.html - À propos
 
 - Company history: fondée 1998 par M. CANDAS Frédéric, SARL créée 2003, agrément MEMIS 2014
 - Key figures: capital 130M FCFA, 1 285 employés, certification SGS
@@ -162,7 +162,7 @@ Abidjan (siège), San Pedro (agence), Korhogo, Issia, Adzopé, Yamoussoukro, Abe
 
 ---
 
-### services.html — Services
+### services.html - Services
 
 - Full detail for all 9 services in a 3-column grid
 - Each service card: inline SVG icon, title, 2–3 sentence description
@@ -171,7 +171,7 @@ Abidjan (siège), San Pedro (agence), Korhogo, Issia, Adzopé, Yamoussoukro, Abe
 
 ---
 
-### galerie.html — Galerie
+### galerie.html - Galerie
 
 - CSS grid photo gallery with placeholder colored divs (aspect-ratio 16/9, labeled "Photo [n]")
 - Vanilla JS lightbox (no library): click opens overlay with close button and prev/next navigation
@@ -179,7 +179,7 @@ Abidjan (siège), San Pedro (agence), Korhogo, Issia, Adzopé, Yamoussoukro, Abe
 
 ---
 
-### partenaires.html — Partenaires & Certifications
+### partenaires.html - Partenaires & Certifications
 
 - SGS certification featured prominently in a highlighted banner
 - Client logos section: CSS grid of logo placeholder boxes (gray border, 150×80px, labeled "Partenaire [n]")
@@ -187,7 +187,7 @@ Abidjan (siège), San Pedro (agence), Korhogo, Issia, Adzopé, Yamoussoukro, Abe
 
 ---
 
-### temoignages.html — Témoignages
+### temoignages.html - Témoignages
 
 - 3 placeholder testimonial cards
 - Each: quote text, client name, company name, 5-star CSS rating
@@ -195,7 +195,7 @@ Abidjan (siège), San Pedro (agence), Korhogo, Issia, Adzopé, Yamoussoukro, Abe
 
 ---
 
-### blog.html — Actualités
+### blog.html - Actualités
 
 - 3 placeholder article cards: title, date, excerpt (2 sentences), "Lire la suite →" → `blog/article-[n].html`
 - Each `blog/article-[n].html`: full placeholder article with heading, date, body paragraph
@@ -203,7 +203,7 @@ Abidjan (siège), San Pedro (agence), Korhogo, Issia, Adzopé, Yamoussoukro, Abe
 
 ---
 
-### carrieres.html — Carrières
+### carrieres.html - Carrières
 
 - 2 placeholder job cards: title, location (Abidjan), contract type (CDI / CDD), short description, "Postuler" button
 - "Postuler" button: `mailto:contact@gardians.ci?subject=Candidature%20-%20[Titre du poste]`
@@ -211,7 +211,7 @@ Abidjan (siège), San Pedro (agence), Korhogo, Issia, Adzopé, Yamoussoukro, Abe
 
 ---
 
-### contact.html — Contact
+### contact.html - Contact
 
 **Contact form fields:**
 - Nom complet* (text)
@@ -224,11 +224,11 @@ Abidjan (siège), San Pedro (agence), Korhogo, Issia, Adzopé, Yamoussoukro, Abe
 - Vanilla JS validation: required fields, email format regex, show inline error messages
 
 **Contact info block (side column):**
-- Adresse: 18BP 2473 — ABIDJAN 18, Treichville, Bd FH BOIGNY
+- Adresse: 18BP 2473 - ABIDJAN 18, Treichville, Bd FH BOIGNY
 - Téléphone: 27 21 756 205 / 27 24 340 340 (tel: links)
 - WhatsApp: clickable → `https://wa.me/2252724340340`
 - Email: clickable → `mailto:contact@gardians.ci`
-- GPS: 5°18'21"N — 4°1'1"W
+- GPS: 5°18'21"N - 4°1'1"W
 
 **Map placeholder:**
 - Styled div showing GPS coordinates as text + "Voir sur Google Maps" link → `https://maps.google.com/?q=5.305833,-4.016944`
@@ -236,11 +236,11 @@ Abidjan (siège), San Pedro (agence), Korhogo, Issia, Adzopé, Yamoussoukro, Abe
 
 ---
 
-## SEO — Complete Implementation
+## SEO - Complete Implementation
 
 ### `<head>` template (apply to every page with unique values)
 
-Every page must have this full `<head>` block. Values in `[brackets]` are page-specific — see the SEO table below.
+Every page must have this full `<head>` block. Values in `[brackets]` are page-specific - see the SEO table below.
 
 ```html
 <head>
@@ -284,17 +284,17 @@ Every page must have this full `<head>` block. Values in `[brackets]` are page-s
 
 | Page | `<title>` | `<meta name="description">` |
 |---|---|---|
-| `index.html` | Gardian's Assistance — Sécurité privée à Abidjan \| Gardiennage & Surveillance | Prestataire de sécurité privée agréé en Côte d'Ivoire depuis 1998. Gardiennage, vidéosurveillance, protection rapprochée à Abidjan et dans 15 villes. |
-| `services.html` | Nos services de sécurité — Gardiennage, Vidéosurveillance, Protection \| Gardian's | Découvrez les 9 services de Gardian's Assistance : gardiennage, vidéo surveillance, géolocalisation, contrôle d'accès, téléassistance et application ASAP. |
-| `a-propos.html` | À propos — Société de sécurité agréée depuis 1998 \| Gardian's Assistance | Gardian's Assistance, fondée en 1998 par M. CANDAS Frédéric. 1 285 collaborateurs, agrément MEMIS, certification SGS, présente dans toute la Côte d'Ivoire. |
-| `contact.html` | Contactez-nous — Devis sécurité Abidjan \| Gardian's Assistance | Contactez Gardian's Assistance pour un devis personnalisé. Treichville, Abidjan. Tél : 27 21 756 205. Email : contact@gardians.ci |
-| `galerie.html` | Galerie photos — Gardian's Assistance en action \| Sécurité Abidjan | Photos de nos équipes de gardiennage, agents de sécurité et interventions sur le terrain à Abidjan et en Côte d'Ivoire. |
-| `partenaires.html` | Partenaires & Certifications — SGS \| Gardian's Assistance | Gardian's Assistance est certifié SGS et travaille avec des partenaires de confiance en Côte d'Ivoire. |
-| `temoignages.html` | Témoignages clients — Gardian's Assistance \| Sécurité privée CIV | Ce que nos clients disent de Gardian's Assistance, prestataire de sécurité privée de référence en Côte d'Ivoire. |
-| `blog.html` | Actualités sécurité — Blog Gardian's Assistance | Conseils, actualités et guides pratiques sur la sécurité privée, le gardiennage et la protection en Côte d'Ivoire. |
-| `carrieres.html` | Carrières — Rejoignez Gardian's Assistance \| Emploi sécurité Abidjan | Gardian's Assistance recrute des agents de sécurité, gardiens et techniciens en Côte d'Ivoire. Postulez dès maintenant. |
+| `index.html` | Gardian's Assistance - Sécurité privée à Abidjan \| Gardiennage & Surveillance | Prestataire de sécurité privée agréé en Côte d'Ivoire depuis 1998. Gardiennage, vidéosurveillance, protection rapprochée à Abidjan et dans 15 villes. |
+| `services.html` | Nos services de sécurité - Gardiennage, Vidéosurveillance, Protection \| Gardian's | Découvrez les 9 services de Gardian's Assistance : gardiennage, vidéo surveillance, géolocalisation, contrôle d'accès, téléassistance et application ASAP. |
+| `a-propos.html` | À propos - Société de sécurité agréée depuis 1998 \| Gardian's Assistance | Gardian's Assistance, fondée en 1998 par M. CANDAS Frédéric. 1 285 collaborateurs, agrément MEMIS, certification SGS, présente dans toute la Côte d'Ivoire. |
+| `contact.html` | Contactez-nous - Devis sécurité Abidjan \| Gardian's Assistance | Contactez Gardian's Assistance pour un devis personnalisé. Treichville, Abidjan. Tél : 27 21 756 205. Email : contact@gardians.ci |
+| `galerie.html` | Galerie photos - Gardian's Assistance en action \| Sécurité Abidjan | Photos de nos équipes de gardiennage, agents de sécurité et interventions sur le terrain à Abidjan et en Côte d'Ivoire. |
+| `partenaires.html` | Partenaires & Certifications - SGS \| Gardian's Assistance | Gardian's Assistance est certifié SGS et travaille avec des partenaires de confiance en Côte d'Ivoire. |
+| `temoignages.html` | Témoignages clients - Gardian's Assistance \| Sécurité privée CIV | Ce que nos clients disent de Gardian's Assistance, prestataire de sécurité privée de référence en Côte d'Ivoire. |
+| `blog.html` | Actualités sécurité - Blog Gardian's Assistance | Conseils, actualités et guides pratiques sur la sécurité privée, le gardiennage et la protection en Côte d'Ivoire. |
+| `carrieres.html` | Carrières - Rejoignez Gardian's Assistance \| Emploi sécurité Abidjan | Gardian's Assistance recrute des agents de sécurité, gardiens et techniciens en Côte d'Ivoire. Postulez dès maintenant. |
 
-### Blog articles — SEO-optimized placeholder titles
+### Blog articles - SEO-optimized placeholder titles
 
 Use these exact titles and slugs for the 3 placeholder articles. They target real search queries:
 
@@ -447,14 +447,14 @@ Generate a 1200×630px SVG:
 ## Technical Constraints
 
 - **Pure static:** HTML5 + CSS3 + Vanilla JS only. Zero build tools. Zero npm. Zero frameworks.
-- **No external CSS frameworks** — no Bootstrap, no Tailwind. Custom CSS only.
+- **No external CSS frameworks** - no Bootstrap, no Tailwind. Custom CSS only.
 - **Google Fonts** loaded via `<link>` in `<head>` for every page (Montserrat + Inter).
 - **Performance:** No external images unless provided by client. Use CSS shapes and colored `<div>` placeholders only.
 - **Accessibility:** Semantic HTML5 tags (`<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`), `alt` on all `<img>`, `aria-label` on icon-only buttons, sufficient color contrast.
 - **GitHub Pages ready:** all paths relative, no server-side dependencies.
 - **Mobile-first responsive:** breakpoints at 768px (tablet) and 1024px (desktop).
 - **CSS custom properties** in `:root` for all brand colors, font sizes, and spacing scale.
-- **No inline styles** — all styling in CSS files.
+- **No inline styles** - all styling in CSS files.
 
 ---
 

@@ -68,12 +68,12 @@ storybook-static
 # Environment
 .env
 
-# Root npm (husky/lint-staged only) — frontend uses pnpm
+# Root npm (husky/lint-staged only) - frontend uses pnpm
 package-lock.json
 
 backend/bin
 #*.json
-# Docker dev config (sans secret) — doit être versionné pour que le stack compose marche au clone
+# Docker dev config (sans secret) - doit être versionné pour que le stack compose marche au clone
 #!docker/keycloak/papillon-realm.json
 #!docker/pgadmin/servers.json
 .claude/*

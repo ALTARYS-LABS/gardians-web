@@ -1,11 +1,11 @@
-# CLAUDE.md — GARDIAN'S ASSISTANCE Website
-## Fichier de gouvernance projet · v2.0 (maquettes Claude Design intégrées)
+# CLAUDE.md - GARDIAN'S ASSISTANCE Website
+## Fichier de gouvernance projet | v2.1 (maquettes Claude Design intégrées, mise à jour 2026-12-08)
 
 ---
 
 ## 0. MISSION STATEMENT
 
-Construire le site vitrine statique de GARDIAN'S ASSISTANCE — entreprise de sécurité privée agréée en Côte d'Ivoire — pixel-fidèle aux maquettes Claude Design approuvées.
+Construire le site vitrine statique de GARDIAN'S ASSISTANCE - entreprise de sécurité privée agréée en Côte d'Ivoire - pixel-fidèle aux maquettes Claude Design approuvées.
 
 **Stack imposée :**
 - HTML5 sémantique
@@ -29,7 +29,6 @@ Construire le site vitrine statique de GARDIAN'S ASSISTANCE — entreprise de s�
 
 ### 1.3 Chemins
 - ZÉRO chemin absolu → toujours `./css/`, `./images/`, `./js/`, `../images/`
-- URLs sociales Facebook et LinkedIn → `href="#" <!-- TODO: URL à fournir -->`
 
 ### 1.4 CSS
 - TOUS les tokens de design via `--custom-properties` dans `:root` (variables.css)
@@ -54,13 +53,17 @@ gardians-web/
 ├── services.html
 ├── galerie.html
 ├── temoignages.html
-├── contact.html
+├── contact.html          ← inclut la section Recrutement (#recrutement)
 ├── partenaires.html      ← placeholder (contenu à fournir)
-├── blog.html             ← placeholder (contenu à fournir)
-├── carrieres.html        ← placeholder (contenu à fournir)
 ├── 404.html
 ├── sitemap.xml
 ├── robots.txt
+├── CNAME                 ← gardians.altaryslabs.com
+├── outils/
+│   └── version-assets.py ← ajoute ?v=<empreinte> aux liens CSS et JS
+├── v2/                   ← site V2 (branche feat/v2, Cloudflare Pages gardians2.altaryslabs.com)
+├── v3/                   ← site V3 (branche feat/v3, Cloudflare Pages, projet à créer)
+├── v4/                   ← site V4 (branche feat/v4, Cloudflare Pages, projet à créer)
 ├── css/
 │   ├── reset.css
 │   ├── variables.css     ← :root tokens UNIQUEMENT
@@ -72,11 +75,14 @@ gardians-web/
 │       ├── services.css
 │       ├── gallery.css
 │       ├── testimonials.css
+│       ├── implantations.css
 │       └── contact.css
 ├── js/
 │   ├── nav.js
 │   ├── gallery-filter.js
-│   └── contact-form.js
+│   ├── contact-form.js   ← formulaires devis et candidature
+│   ├── map.js            ← carte Google Maps chargée après clic
+│   └── implantations.js
 └── images/
     ├── logo/
     │   ├── gardians-logo.svg
@@ -84,7 +90,7 @@ gardians-web/
     ├── icons/
     │   └── [icônes SVG individuels : shield, camera, pin, lock, headphone, person, etc.]
     ├── gallery/
-    │   └── [images galerie — fournies par client]
+    │   └── [images galerie - fournies par client]
     └── og-image.jpg      ← 1200×630px pour Open Graph
 ```
 
@@ -95,15 +101,17 @@ gardians-web/
 ### 3.1 Navigation (`<nav class="nav" id="main-nav">`)
 
 **Éléments visibles :**
+- Bande noire `.topbar` en haut (hauteur `--topbar-height: 36px`) : "Sécurité de personnes et de sites en Côte d'Ivoire" + "Appelez-nous : 27 21 756 205 / 27 24 340 340" (slogan masqué < 768px, libellé "Appelez-nous" masqué < 480px)
+- Barre de menu blanche (hauteur `--nav-height: 72px`), filet bas `--color-gray-mid`, logo et liens en noir
 - Logo gauche (SVG)
-- Liens : Accueil | À propos | Services | Galerie | Partenaires | Témoignages | Blog | Carrières | Contact
+- Liens : Accueil | À propos | Services | Galerie | Partenaires | Témoignages | Contact
 - CTA bouton jaune : "Nous contacter" → `contact.html`
-- Lien actif : couleur jaune + border-bottom 2px jaune
-- Hamburger mobile (< 768px) : 3 barres blanches, aria-expanded
+- Lien actif : noir graisse 700 + filet jaune
+- Hamburger (< 1024px) : 3 barres noires, aria-expanded, panneau blanc sous la barre
 
 **Comportement JS (nav.js) :**
 ```javascript
-// Sticky + fond dark au scroll
+// Sticky + ombre au scroll (le fond reste blanc)
 window.addEventListener('scroll', () => {
   nav.classList.toggle('nav--scrolled', window.scrollY > 60);
 });
@@ -118,13 +126,15 @@ toggle.addEventListener('click', () => {
 ### 3.2 Footer (`<footer class="footer">`)
 
 **3 colonnes :**
-1. Logo blanc + tagline "Votre sécurité, notre priorité." + icônes sociales (F | in | WA)
-2. "NAVIGATION" (jaune uppercase) + liste liens (9 liens)
-3. "CONTACT" (jaune uppercase) + adresse, 2 tels, email, WhatsApp
+1. Logo blanc + tagline "Votre sécurité, notre priorité." + icônes sociales (F | in)
+2. "NAVIGATION" (jaune uppercase) + liste liens (8 liens) : Accueil, À propos, Services, Galerie, Partenaires, Témoignages, Contact, Recrutement (`contact.html#recrutement`)
+3. "CONTACT" (jaune uppercase) + adresse, 2 tels, email
+
+**WhatsApp :** l'entreprise n'est pas joignable par WhatsApp. Aucun lien ni icône WhatsApp, sur aucune version.
 
 **Icônes sociales :** carrés 36×36px, fond `#1A1A1A`, SVG blanc, hover fond jaune `#F5C400`
 
-**Note importante :** URLs Facebook et LinkedIn = `href="#"` avec commentaire TODO
+**URLs sociales :** Facebook `https://www.facebook.com/gardiansassistance.officiel/`, LinkedIn `https://www.linkedin.com/company/gardian-s-assistance/` (target="_blank", rel="noopener noreferrer")
 
 ### 3.3 Boutons
 
@@ -213,7 +223,7 @@ Hover : box-shadow + translateY(-2px)
 
 ## 4. COMPOSANTS SPÉCIFIQUES PAR PAGE
 
-### 4.1 index.html — Composants spécifiques
+### 4.1 index.html - Composants spécifiques
 
 #### Stats Bar (`.stats-bar`)
 - Fond `#F5C400` (jaune plein)
@@ -231,7 +241,7 @@ Hover : box-shadow + translateY(-2px)
 - Fond `rgba(255,255,255,0.05)`, border `rgba(255,255,255,0.1)`
 - Icône SVG jaune + label blanc
 
-### 4.2 a-propos.html — Composants spécifiques
+### 4.2 a-propos.html - Composants spécifiques
 
 #### History Stat Cards (`.history-stat`)
 - 2 cards empilées, fond `#0D0D0D`
@@ -253,7 +263,7 @@ Hover : box-shadow + translateY(-2px)
 - Colonne label : uppercase, muted, 220px
 - Alternance de couleur légère sur les `<tr>` (optionnel)
 
-### 4.3 services.html — Composants spécifiques
+### 4.3 services.html - Composants spécifiques
 
 #### Services Grid Full (`.services-grid--full`)
 - 3 colonnes × 3 rangées = 9 service cards
@@ -264,7 +274,7 @@ Hover : box-shadow + translateY(-2px)
 - Fond `#0D0D0D`, border-left jaune au hover
 - Grille 2×2
 
-### 4.4 galerie.html — Composants spécifiques
+### 4.4 galerie.html - Composants spécifiques
 
 #### Gallery Filter Tabs (`.gallery-filter`)
 - `role="tab"`, `aria-selected`
@@ -302,7 +312,7 @@ document.querySelectorAll('.gallery-filter').forEach(btn => {
 });
 ```
 
-### 4.5 temoignages.html — Composants spécifiques
+### 4.5 temoignages.html - Composants spécifiques
 
 #### Featured Testimonial (`.testimonial-featured`)
 - Fond `#0D0D0D`, pleine largeur
@@ -317,7 +327,7 @@ document.querySelectorAll('.gallery-filter').forEach(btn => {
 - Séparateur `<hr>` style fin gris
 - Nom Montserrat SemiBold + rôle Inter jaune
 
-### 4.6 contact.html — Composants spécifiques
+### 4.6 contact.html - Composants spécifiques
 
 #### Contact Form (`.contact-form`)
 - Grille 2 colonnes pour `[Nom | Email]` et `[Téléphone | Objet (select)]`
@@ -331,6 +341,11 @@ document.querySelectorAll('.gallery-filter').forEach(btn => {
 - 5 items avec icône SVG jaune + label jaune small + valeur blanche
 - Carte interactive → placeholder fond `#0D0D0D` + pin SVG jaune + texte GPS
 
+#### Recrutement (`#recrutement`)
+- Remplace l'ancienne page `carrieres.html` (supprimée)
+- Formulaire `#candidature-form` : nom (`c-nom`), téléphone (`c-tel`, 8 chiffres minimum), poste (`c-poste`), CV (`c-cv`, PDF, DOC ou DOCX, 5 Mo maximum)
+- Validation dans `js/contact-form.js`
+
 ---
 
 ## 5. SEO REFERENCE
@@ -339,12 +354,12 @@ document.querySelectorAll('.gallery-filter').forEach(btn => {
 
 | Page | `<title>` | `<meta description>` |
 |---|---|---|
-| index.html | GARDIAN'S ASSISTANCE — Sécurité privée agréée en Côte d'Ivoire | Prestataire de sécurité privée agréé depuis 1998. Gardiennage, vidéosurveillance, géolocalisation, contrôle d'accès. 1 285 agents dans 15+ villes. |
-| a-propos.html | À propos — GARDIAN'S ASSISTANCE \| Histoire, agrément et présence nationale | Fondée en 1998 par M. CANDAS Frédéric, GARDIAN'S ASSISTANCE est agréée par le Ministère de l'Intérieur. SARL de 130M F CFA de capital, 1 285 agents dans 15+ villes. |
-| services.html | Nos Services — GARDIAN'S ASSISTANCE \| Gardiennage, Vidéosurveillance, Géolocalisation | Gardiennage, vidéosurveillance, géolocalisation, contrôle d'accès, téléassistance, protection rapprochée, rondes, sécurité événementielle, conseil & audit. Application ASAP. |
-| galerie.html | Galerie — GARDIAN'S ASSISTANCE \| Équipes, Équipements, Formations, Événements | Découvrez nos équipes sur le terrain, nos équipements de sécurité, nos formations et événements. Photos authentiques de GARDIAN'S ASSISTANCE en Côte d'Ivoire. |
-| temoignages.html | Témoignages — GARDIAN'S ASSISTANCE \| Avis de nos clients | Découvrez ce que disent nos clients : banques, industries, sites miniers, pharmaceutiques, événements en Côte d'Ivoire. GARDIAN'S ASSISTANCE, partenaire de confiance depuis 1998. |
-| contact.html | Contact — GARDIAN'S ASSISTANCE \| Demande de devis, Treichville Abidjan | Contactez GARDIAN'S ASSISTANCE pour un devis. Treichville, Abidjan. Tél : 27 21 756 205. Email : contact@gardians.ci. |
+| index.html | GARDIAN'S ASSISTANCE - Sécurité privée agréée en Côte d'Ivoire | Prestataire de sécurité privée agréé depuis 1998. Gardiennage, vidéosurveillance, géolocalisation, contrôle d'accès. 1 285 agents dans 15+ villes. |
+| a-propos.html | À propos - GARDIAN'S ASSISTANCE \| Histoire, agrément et présence nationale | Fondée en 1998 par M. CANDAS Frédéric, GARDIAN'S ASSISTANCE est agréée par le Ministère de l'Intérieur. SARL de 130M F CFA de capital, 1 285 agents dans 15+ villes. |
+| services.html | Nos Services - GARDIAN'S ASSISTANCE \| Gardiennage, Vidéosurveillance, Géolocalisation | Gardiennage, vidéosurveillance, géolocalisation, contrôle d'accès, téléassistance, protection rapprochée, rondes, sécurité événementielle, conseil & audit. Application ASAP. |
+| galerie.html | Galerie - GARDIAN'S ASSISTANCE \| Équipes, Équipements, Formations, Événements | Découvrez nos équipes sur le terrain, nos équipements de sécurité, nos formations et événements. Photos authentiques de GARDIAN'S ASSISTANCE en Côte d'Ivoire. |
+| temoignages.html | Témoignages - GARDIAN'S ASSISTANCE \| Avis de nos clients | Découvrez ce que disent nos clients : banques, industries, sites miniers, pharmaceutiques, événements en Côte d'Ivoire. GARDIAN'S ASSISTANCE, partenaire de confiance depuis 1998. |
+| contact.html | Contact - GARDIAN'S ASSISTANCE \| Demande de devis, Treichville Abidjan | Contactez GARDIAN'S ASSISTANCE pour un devis. Treichville, Abidjan. Tél : 27 21 756 205. Email : contact@gardians.ci. |
 
 ### Schema.org (index.html uniquement)
 - Type : `LocalBusiness`
@@ -401,7 +416,7 @@ document.querySelectorAll('.gallery-filter').forEach(btn => {
 - Messages d'erreur inline sous les champs
 - État chargement (bouton désactivé pendant soumission)
 - Message de succès dans `.form-status`
-- ⚠️ Formulaire statique — à connecter à Formspree ou Netlify Forms en production
+- ⚠️ Formulaires statiques (devis et candidature) : à connecter à un service d'envoi en production
 
 ---
 
@@ -421,15 +436,13 @@ Tous ces éléments sont marqués `<!-- AI-generated, to be reviewed by client -
 - [ ] Aminata Koné / Tridem Pharma
 - [ ] Sophie Lefèvre / Air France
 
-### Galerie (14 items)
+### Galerie (16 photos)
 - [ ] Titres de toutes les photos
 - [ ] Catégorisation des photos (terrain / équipements / formations / événements)
 
 ### Données à confirmer
-- [ ] URL Facebook officielle
-- [ ] URL LinkedIn officielle
 - [ ] URLs App Store / Google Play / Windows Store pour l'application ASAP
-- [ ] Photos terrain, équipements, formation, événements (fichiers à fournir)
+- [ ] Visuel de géolocalisation (page Services, emplacement "Visuel à venir")
 - [ ] Photo de l'équipe (section hero accueil)
 - [ ] Screenshot ou visuel de l'application ASAP
 
@@ -441,9 +454,9 @@ Tous ces éléments sont marqués `<!-- AI-generated, to be reviewed by client -
 □ W3C HTML validator : 0 erreur, 0 avertissement
 □ W3C CSS validator : 0 erreur
 □ Lighthouse desktop : Performance ≥ 85, Accessibility ≥ 90, SEO ≥ 90, Best Practices ≥ 85
-□ Test mobile : 360px (Samsung Galaxy A) — layout correct
-□ Test tablette : 768px — layout correct
-□ Test desktop : 1440px — layout correct
+□ Test mobile : 360px (Samsung Galaxy A) - layout correct
+□ Test tablette : 768px - layout correct
+□ Test desktop : 1440px - layout correct
 □ Tous les liens internes : fonctionnels (pas de 404)
 □ Formulaire contact : validation JS OK sur tous les cas d'erreur
 □ Filtre galerie : tous les filtres fonctionnels (Tout, Terrain, Équipements, Formations, Événements)
@@ -464,8 +477,19 @@ Tous ces éléments sont marqués `<!-- AI-generated, to be reviewed by client -
 ## 10. NOTES DE DÉPLOIEMENT (GitHub Pages)
 
 - Repo : `https://github.com/ALTARYS-LABS/gardians-web`
-- URL de production cible : `https://gardians.ci` (domaine custom à configurer dans Pages)
+- URL actuelle : `https://gardians.altaryslabs.com` (fichier `CNAME`) ; domaine final `https://gardians.ci` à configurer
 - Branche de déploiement : `main`
+- Chaque modification de la V1 se fait sur une nouvelle branche créée depuis `main`
+- Avant chaque commit qui modifie un CSS ou un JS : `python3 -I outils/version-assets.py` (ajoute `?v=<empreinte>` aux liens)
+
+## 11. VERSIONS V2, V3 ET V4 (Cloudflare Pages)
+
+- `v2/` : branche `feat/v2`, `https://gardians2.altaryslabs.com`, documentée dans `v2/README.md`
+- `v3/` : branche `feat/v3`, copie de la V2 avec le hero de l'accueil en gris clair `#F3F5F9`, documentée dans `v3/README.md`
+- `v4/` : branche `feat/v4`, copie de la V2 avec le hero de l'accueil en bleu marine `#061433`, documentée dans `v4/README.md`
+- Indépendantes de la V1 ; textes à renseigner dans `js/content.js` de chaque version
+- `noindex, nofollow` (fichier `_headers` et balise meta) tant qu'elles ne remplacent pas la V1
+- Avant chaque commit qui modifie un CSS ou un JS : `python3 -I v2/outils/version-assets.py` (ou `v3/`, `v4/`)
 - Fichier d'entrée GitHub Pages : `index.html` (racine)
 - Domaine custom : configurer CNAME dans Settings > Pages
 - HTTPS : activé automatiquement par GitHub Pages
